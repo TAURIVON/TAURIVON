@@ -827,10 +827,10 @@
 
             try {
                 const response = await fetch(`${BIN_URL}/latest`, {
-                    headers: {
-                        "X-Access-Key": API_KEY,
-                    },
-                });
+    headers: {
+        "X-Access-Key": API_KEY, // або "X-Master-Key"
+    },
+});
                 if (!response.ok) {
                     throw new Error(`HTTP ${response.status}`);
                 }
