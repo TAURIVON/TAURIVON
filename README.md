@@ -2,62 +2,71 @@ TAURIVON
 
 TECHNOLOGY OF THE FUTURE
 
-<p align="center">
-  <strong>ТЕХНОЛОГІЧНА КОМПАНІЯ МАЙБУТНЬОГО</strong>
-</p>
-<p align="center">
-  <a href="https://taurivon.cloud-ip.cc/">OFFICIAL WEBSITE</a>
-</p>
+Технологічна компанія майбутнього
+
+🌐 Official Website: https://taurivon.cloud-ip.cc/
 
 ⸻
 
 ABOUT US
 
-TAURIVON — незалежний технологічний проєкт, що розробляє програмне забезпечення, цифрові інструменти та експериментальні технології.
+TAURIVON — технологічний проєкт, присвячений створенню програмного забезпечення, цифрових інструментів та інноваційних рішень.
 
-Наша мета — створювати власні технологічні рішення, розвивати програмування та досліджувати можливості майбутнього.
+Наша мета — розвивати власну технологічну екосистему та створювати корисні продукти.
 
-OUR PRODUCTS
+FOUNDER: Дерій Єгор
 
-PRODUCT	DESCRIPTION
-TAURIVON BROWSER	Власний браузер із системою плагінів
-CHATEPT	Експериментальний локальний чат-бот
-SECURITY HUB	Навчальна утиліта для огляду системи
-TAURIVON CALC	Калькулятор
-TAURIVON CODER	Інструмент для роботи з кодом
-TAURIVON TRANSLATOR	Інструмент перекладу
+OUR PROJECTS
+
+PROJECT	VERSION	DESCRIPTION
+TAURIVON Browser	v0.14.0	Власний браузер
+ChatEPT	v0.3.2	Експериментальний чат-бот
+Security Hub	v4.0	Інструмент системного аналізу
+TAURIVON Calc	v0.1	Калькулятор
+TAURIVON Coder	v1.3	Інструмент для роботи з кодом
+TAURIVON Translator	v1.2.0	Перекладач
 
 TECHNOLOGIES
 
-* PYTHON
+* Python
 * HTML5
 * CSS3
-* JAVASCRIPT
-* QT / PYSIDE6
-* CLOUDFLARE
+* JavaScript
+* SQLite
+* PySide6
+* Qt
 
-PROJECT LINKS
+PYTHON VERSION
 
-* 🌐 WEBSITE: https://taurivon.cloud-ip.cc/
-* 📦 GITHUB: https://github.com/TAURIVON
-* 🎥 YOUTUBE: https://www.youtube.com/@TAURIVON
-* 📖 DOCUMENTATION: https://taurivon.cloud-ip.cc/docs.html
-* 🔐 SECURITY: https://taurivon.cloud-ip.cc/security.html
+Python 3.14.5
 
-OUR MISSION
+TAURIVON використовує Python 3.14.5 у середовищі розробки.
 
-TECHNOLOGY. INNOVATION. FUTURE.
+Download: https://www.python.org/downloads/release/python-3145/
 
-Ми розвиваємо TAURIVON крок за кроком — від ідеї до власної технологічної екосистеми.
+Check version:
+
+python --version
+
+OFFICIAL LINKS
+
+* Website: https://taurivon.cloud-ip.cc/
+* GitHub: https://github.com/TAURIVON
+* YouTube: https://www.youtube.com/@TAURIVON
+* Core Repository: https://github.com/TAURIVON/TAURIVON-CORE
 
 CONTACT
 
-📧 taurivon@ukr.net
+Email: taurivon@ukr.net
+
+LICENSE
+
+Ліцензія окремих програм і компонентів визначається відповідними файлами LICENSE у репозиторіях.
 
 ⸻
 
-<p align="center">
-  <strong>TAURIVON TEAM</strong><br>
-  TECHNOLOGY OF THE FUTURE<br>
-  © 2026 TAURIVON
-</p>
+TAURIVON TEAM
+
+TECHNOLOGY OF THE FUTURE
+
+© 2026 TAURIVON
