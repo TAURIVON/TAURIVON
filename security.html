@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Політика безпеки та конфіденційності TAURIVON.">
+    <title>Безпека та конфіденційність — TAURIVON</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen">
+
+<header class="border-b border-slate-800">
+    <div class="max-w-5xl mx-auto px-6 py-5 flex justify-between items-center">
+        <a href="index.html" class="text-2xl font-bold text-emerald-400">TAURIVON</a>
+        <a href="docs.html" class="text-emerald-400 hover:text-emerald-300">
+            Документація
+        </a>
+    </div>
+</header>
+
+<main class="max-w-5xl mx-auto px-6 py-12">
+    <p class="text-emerald-400 font-semibold mb-3">TAURIVON SECURITY</p>
+    <h1 class="text-4xl font-bold mb-4">Безпека та конфіденційність</h1>
+    <p class="text-slate-400 mb-10">
+        Інформація про обробку даних, локальне зберігання та мережеві функції
+        програм TAURIVON.
+    </p>
+
+    <section class="mb-10">
+        <h2 class="text-2xl font-bold mb-4">1. Загальні принципи</h2>
+        <p class="text-slate-300 leading-7">
+            TAURIVON прагне мінімізувати обробку персональних даних,
+            пояснювати призначення функцій програм і надавати користувачам
+            зрозумілу інформацію про зберігання даних.
+            Фактична поведінка кожної програми залежить від її версії,
+            налаштувань та підключених сервісів.
+        </p>
+    </section>
+
+    <section class="mb-10">
+        <h2 class="text-2xl font-bold mb-4">2. Локальне зберігання</h2>
+        <p class="text-slate-300 leading-7 mb-4">
+            Деякі програми зберігають інформацію безпосередньо на пристрої.
+            Наприклад, TAURIVON Browser використовує локальний профіль
+            користувача.
+        </p>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+            <p class="font-semibold text-emerald-400 mb-2">
+                Папка профілю TAURIVON Browser
+            </p>
+            <code class="text-sm text-slate-300">%USERPROFILE%\.taurivon</code>
+            <p class="text-slate-400 text-sm mt-3">
+                У ній можуть зберігатися налаштування, база даних та файли
+                плагінів.
+            </p>
+        </div>
+    </section>
+
+    <section class="mb-10">
+        <h2 class="text-2xl font-bold mb-4">3. Дані програм</h2>
+        <div class="space-y-4">
+            <div class="bg-slate-900 rounded-xl p-5">
+                <h3 class="font-bold text-lg">ChatEPT</h3>
+                <p class="text-slate-300 mt-2">
+                    Експериментальний локальний бот. Історія та пам'ять
+                    можуть зберігатися у файлі
+                    <code>chatept_memory.json</code>.
+                    ChatEPT не є великою мовною моделлю.
+                </p>
+            </div>
+
+            <div class="bg-slate-900 rounded-xl p-5">
+                <h3 class="font-bold text-lg">TAURIVON Calc</h3>
+                <p class="text-slate-300 mt-2">
+                    Історія обчислень зберігається в пам'яті поточного сеансу
+                    та очищується після закриття програми.
+                </p>
+            </div>
+
+            <div class="bg-slate-900 rounded-xl p-5">
+                <h3 class="font-bold text-lg">TAURIVON Browser</h3>
+                <p class="text-slate-300 mt-2">
+                    Може використовувати локальну базу даних, налаштування,
+                    історію, закладки та встановлені плагіни.
+                </p>
+            </div>
+
+            <div class="bg-slate-900 rounded-xl p-5">
+                <h3 class="font-bold text-lg">Security Hub</h3>
+                <p class="text-slate-300 mt-2">
+                    Може зберігати налаштування у файлі
+                    <code>taurivon_sec_config.json</code>.
+                    Деякі функції переглядають локальні відомості про процеси
+                    та мережеві з'єднання.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb-10">
+        <h2 class="text-2xl font-bold mb-4">4. Мережеві функції</h2>
+        <p class="text-slate-300 leading-7">
+            Окремі функції TAURIVON можуть звертатися до інтернету:
+            наприклад, для відкриття вебсторінок, отримання онлайн-перекладу,
+            завантаження оновлень або взаємодії з підключеними сервісами.
+            Під час такого використання відповідні запити можуть передаватися
+            стороннім серверам.
+        </p>
+        <p class="text-slate-300 leading-7 mt-3">
+            Перед використанням зовнішніх сервісів перевіряйте їхні власні
+            правила конфіденційності та не передавайте їм паролі, секретні
+            ключі або іншу конфіденційну інформацію без необхідності.
+        </p>
+    </section>
+
+    <section class="mb-10">
+        <h2 class="text-2xl font-bold mb-4">5. Плагіни</h2>
+        <p class="text-slate-300 leading-7">
+            Плагіни TAURIVON Browser можуть мати доступ до можливостей
+            програми та системи відповідно до способу їх реалізації.
+            Сторонній або неперевірений плагін може створювати ризики
+            для безпеки. Встановлюйте лише плагіни з джерел, яким довіряєте,
+            і перевіряйте їхній код.
+        </p>
+    </section>
+
+    <section class="mb-10">
+        <h2 class="text-2xl font-bold mb-4">6. Рекомендації користувачам</h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+            <li>Не передавайте нікому паролі та приватні ключі.</li>
+            <li>Завантажуйте програми з офіційних джерел TAURIVON.</li>
+            <li>Перевіряйте файли перед запуском.</li>
+            <li>Не встановлюйте невідомі плагіни.</li>
+            <li>Регулярно оновлюйте програми.</li>
+            <li>Створюйте резервні копії важливих локальних даних.</li>
+        </ul>
+    </section>
+
+    <section class="mb-10">
+        <h2 class="text-2xl font-bold mb-4">7. Обмеження</h2>
+        <p class="text-slate-300 leading-7">
+            TAURIVON Security Hub є навчальною утилітою, а не повноцінним
+            антивірусом або брандмауером. Жодна програма не може гарантувати
+            абсолютну безпеку. Описані можливості можуть змінюватися
+            з виходом нових версій.
+        </p>
+    </section>
+
+    <section class="mb-10">
+        <h2 class="text-2xl font-bold mb-4">8. Контакти</h2>
+        <p class="text-slate-300">
+            Запитання щодо безпеки та конфіденційності:
+        </p>
+        <a href="mailto:taurivon@ukr.net"
+           class="text-emerald-400 hover:underline">
+            taurivon@ukr.net
+        </a>
+    </section>
+
+    <p class="text-sm text-slate-500 border-t border-slate-800 pt-6">
+        Документ має інформаційний характер. Перевіряйте фактичну поведінку
+        конкретної версії програми перед публікацією остаточних тверджень.
+    </p>
+</main>
+
+<footer class="border-t border-slate-800 py-6 text-center text-slate-500 text-sm">
+    TAURIVON Team · Technology of the Future · © 2026 TAURIVON
+</footer>
+
+</body>
+</html>
