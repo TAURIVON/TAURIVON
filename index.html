@@ -8,7 +8,10 @@
     <meta name="description"
         content="TAURIVON — екосистема інноваційних проєктів Дерія Єгора: локальний ШІ ChatEPT, захисна утиліта TAURIVON Security Hub та власне програмне забезпечення." />
     <meta name="keywords" content="TAURIVON, Таурівон, ChatEPT, TAURIVON Security Hub, TAURIVON Coder, Дерій Єгор" />
-    <meta name="author" content="Дерій Єгор" />
+    <meta name="author" content="TAURIVON" />
+    <meta name="theme-color" content="#020617" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="canonical" href="https://taurivon.cloud-ip.cc/" />
 
     <!-- Open Graph / Соцмережі -->
     <meta property="og:type" content="website" />
@@ -107,7 +110,8 @@
                 <a href="#posts" class="hover:text-emerald-400 transition-colors">Блог</a>
                 <a href="#roadmap" class="hover:text-emerald-400 transition-colors">Дорожня карта</a>
                 <a href="#faq" class="hover:text-emerald-400 transition-colors">FAQ</a>
-                <a href="https://taurivon.cloud-ip.cc/docs.html" class="hover:text-emerald-400 transition-colors">Документація</a>
+                <a href="docs.html" class="hover:text-emerald-400 transition-colors">Документація</a>
+                <a href="security.html" class="hover:text-emerald-400 transition-colors">Конфіденційність</a>
                 <a href="#contact" class="hover:text-emerald-400 transition-colors">Контакти</a>
             </nav>
 
@@ -139,8 +143,8 @@
                     class="py-1.5 hover:text-emerald-400 transition-colors">Дорожня карта</a>
                 <a href="#faq" onclick="closeMobileMenu()"
                     class="py-1.5 hover:text-emerald-400 transition-colors">FAQ</a>
-                <a href="https://taurivon.cloud-ip.cc/docs.html" onclick="closeMobileMenu()"
-                    class="py-1.5 hover:text-emerald-400 transition-colors">Документація</a>
+                <a href="docs.html" onclick="closeMobileMenu()" class="py-1.5 hover:text-emerald-400 transition-colors">Документація</a>
+                <a href="security.html" onclick="closeMobileMenu()" class="py-1.5 hover:text-emerald-400 transition-colors">Конфіденційність</a>
                 <a href="#contact" onclick="closeMobileMenu()"
                     class="py-1.5 hover:text-emerald-400 transition-colors">Контакти</a>
             </nav>
@@ -160,8 +164,8 @@
                 class="bg-gradient-to-r from-emerald-400 via-teal-300 to-indigo-400 bg-clip-text text-transparent">TAURIVON</span>
         </h1>
         <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-400 mb-12 font-light leading-relaxed">
-            Від ідеї до повноцінної технологічної компанії. Штучний інтелект,
-            програмне забезпечення, системи захисту та власні цифрові екосистеми.
+            Від ідеї до технологічних рішень. Експериментальне програмне забезпечення,
+            цифрові інструменти та власні проєкти TAURIVON.
         </p>
         <div class="flex flex-wrap items-center justify-center gap-4">
             <a href="#software"
@@ -294,7 +298,7 @@
                 </p>
                 <span
                     class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold">
-                    <i class="fa-brands fa-python"></i> Python 3.9+
+                    <i class="fa-brands fa-python"></i> Python 3.14.5
                 </span>
             </div>
         </div>
@@ -311,7 +315,7 @@
                     <div>
                         <div
                             class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold mb-2">
-                            Python 3.9+ • Console App
+                            Python 3.14.5 • Console App
                         </div>
 
                         <h4 class="text-xl font-bold">
@@ -346,7 +350,7 @@
                     <div>
                         <div
                             class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 text-blue-400 text-xs font-semibold mb-2">
-                            Python 3.9+ • Tkinter Desktop App
+                            Python 3.14.5 • Tkinter Desktop App
                         </div>
                         <h4 class="text-xl font-bold">TAURIVON Security Hub v4.0</h4>
                         <p class="text-slate-400 text-sm font-light mt-1">
@@ -374,7 +378,7 @@
                     <div>
                         <div
                             class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 text-xs font-semibold mb-2">
-                            Python 3.9+ • Desktop App
+                            Python 3.14.5 • Desktop App
                         </div>
 
                         <h4 class="text-xl font-bold">TAURIVON Calc v0.1</h4>
@@ -407,7 +411,7 @@
                     <div>
                         <div
                             class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-500/10 text-violet-400 text-xs font-semibold mb-2">
-                            Python 3.9+ • Desktop App
+                            Python 3.14.5 • Desktop App
                         </div>
 
                         <h4 class="text-xl font-bold">TAURIVON Coder v1.3</h4>
@@ -485,11 +489,16 @@
         <dialog id="postDialog"
             class="w-full max-w-md p-6 rounded-2xl bg-slate-900 text-slate-100 border border-slate-700">
             <form onsubmit="publishPost(event)" class="flex flex-col gap-3">
-                <input name="password" type="password" required placeholder="Пароль"
+                <p class="text-xs text-slate-400 leading-relaxed">
+                    Пароль надсилається захищеним HTTPS-з'єднанням до сервера для перевірки.
+                    Не використовуйте пароль від особистих облікових записів.
+                </p>
+                <input name="password" type="password" required autocomplete="current-password"
+                    maxlength="256" placeholder="Пароль адміністратора"
                     class="p-3 rounded-xl bg-slate-950 border border-slate-800" />
-                <input name="title" required placeholder="Заголовок"
+                <input name="title" required maxlength="150" placeholder="Заголовок"
                     class="p-3 rounded-xl bg-slate-950 border border-slate-800" />
-                <textarea name="content" required rows="5" placeholder="Текст посту"
+                <textarea name="content" required maxlength="10000" rows="5" placeholder="Текст посту"
                     class="p-3 rounded-xl bg-slate-950 border border-slate-800"></textarea>
                 <button type="submit"
                     class="py-3 rounded-xl bg-emerald-500 text-slate-950 font-bold">Опублікувати</button>
@@ -501,7 +510,7 @@
         <!-- Posts List Container -->
         <div id="posts-container" class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div class="col-span-full text-center text-slate-400 py-8">
-                Завантаження новин і...
+                Завантаження новин...
             </div>
         </div>
     </section>
@@ -601,8 +610,8 @@
                     <i class="fa-solid fa-chevron-down text-emerald-400 text-sm transition-transform duration-200"></i>
                 </button>
                 <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-400 font-light leading-relaxed">
-                    Встановіть Python версії 3.9 (або новішу). Для TAURIVON Coder додатково встановіть бібліотеку
-                    PySide6: <code>pip install PySide6 send2trash</code>.
+                    Встановіть Python версії 3.14.5. Для TAURIVON Coder додатково встановіть бібліотеки
+                    PySide6 та send2trash: <code>python -m pip install PySide6 send2trash</code>.
                 </div>
             </div>
 
@@ -626,8 +635,9 @@
                     <i class="fa-solid fa-chevron-down text-emerald-400 text-sm transition-transform duration-200"></i>
                 </button>
                 <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-400 font-light leading-relaxed">
-                    ChatEPT запускається локально у вас на комп'ютері, підтримує українську мову, зберігає контекст
-                    розмов і має вбудований математичний калькулятор.
+                    ChatEPT — експериментальний локальний чат-бот, який формує відповіді за правилами та шаблонами.
+                    Він підтримує українську мову й окремі функції роботи з контекстом. Це не велика мовна модель
+                    і не повноцінна нейромережа.
                 </div>
             </div>
 
@@ -642,6 +652,45 @@
                     кнопкою копіювання в розділі «Контакти» нижче — ми відкриті до співпраці та нових ідей.
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Privacy & Transparency Section -->
+    <section id="privacy" class="py-16 px-6 max-w-6xl mx-auto border-t border-slate-900">
+        <div class="glass-card rounded-3xl p-8 md:p-10 border border-slate-800">
+            <div class="flex items-center gap-4 mb-6">
+                <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-bold">Конфіденційність і прозорість</h2>
+                    <p class="text-sm text-slate-400">Коротко про дані та зовнішні сервіси</p>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 text-sm text-slate-300 leading-relaxed">
+                <div>
+                    <h3 class="font-bold text-emerald-400 mb-2">Технічні дані</h3>
+                    <p>Під час відкриття сайту хостинг та зовнішні постачальники ресурсів можуть обробляти технічні дані запиту, наприклад IP-адресу, тип браузера, час запиту та адресу сторінки. Точний склад і строки зберігання залежать від налаштувань відповідних сервісів.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-emerald-400 mb-2">Зовнішні ресурси</h3>
+                    <p>Сайт завантажує бібліотеки стилів та іконок із CDN, а шрифти — із Google Fonts. Під час їх завантаження браузер звертається до відповідних сторонніх серверів.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-emerald-400 mb-2">Блог та Worker</h3>
+                    <p>Новини завантажуються з Cloudflare Worker. Якщо адміністратор публікує допис, його заголовок і текст передаються серверу. Пароль адміністратора передається для серверної перевірки через HTTPS і не записується цим кодом у localStorage.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-emerald-400 mb-2">Керування даними</h3>
+                    <p>Не вводьте в форми сайту особисті паролі, платіжні дані, приватні ключі чи іншу чутливу інформацію. Для питань щодо конфіденційності звертайтеся на електронну пошту TAURIVON.</p>
+                </div>
+            </div>
+
+            <a href="security.html" class="inline-flex items-center gap-2 mt-7 text-emerald-400 hover:text-emerald-300 font-semibold text-sm">
+                Повна політика безпеки та конфіденційності
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
         </div>
     </section>
 
@@ -689,6 +738,12 @@
                     class="hover:text-emerald-400 transition-colors inline-flex items-center gap-1.5">
                     <i class="fa-brands fa-github"></i> GitHub
                 </a>
+                <a href="docs.html" class="hover:text-emerald-400 transition-colors inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-book"></i> Документація
+                </a>
+                <a href="security.html" class="hover:text-emerald-400 transition-colors inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-shield-halved"></i> Конфіденційність
+                </a>
                 <a href="mailto:taurivon@ukr.net"
                     class="hover:text-emerald-400 transition-colors inline-flex items-center gap-1.5">
                     <i class="fa-regular fa-envelope"></i> taurivon@ukr.net
@@ -706,29 +761,59 @@
 
         async function publishPost(event) {
             event.preventDefault();
-            const form = event.target;
-            const button = form.querySelector("button[type=submit]");
+            const form = event.currentTarget;
+            const button = form.querySelector('button[type="submit"]');
+            const password = form.elements.namedItem("password").value;
+            const title = form.elements.namedItem("title").value.trim();
+            const content = form.elements.namedItem("content").value.trim();
+
+            if (!title || !content || !password) {
+                showToast("Заповніть усі поля", "error");
+                return;
+            }
+            if (title.length > 150 || content.length > 10000) {
+                showToast("Заголовок або текст занадто довгий", "error");
+                return;
+            }
+
             button.disabled = true;
+            button.textContent = "Публікація...";
+
             try {
-                const res = await fetch(API_URL, {
+                const response = await fetch(API_URL, {
                     method: "POST",
                     headers: {
                         "Content-Type": "application/json",
-                        "Authorization": `Bearer ${form.password.value}`,
+                        "Accept": "application/json",
+                        "Authorization": `Bearer ${password}`
                     },
-                    body: JSON.stringify({ title: form.elements.title.value.trim(), content: form.content.value.trim() }),
+                    body: JSON.stringify({ title, content })
                 });
-                if (res.status === 401) return showToast("Неправильний пароль", "error");
-                if (!res.ok) throw new Error(`HTTP ${res.status}`);
-                currentPosts = await res.json();
-                renderPosts();
+
+                if (response.status === 401 || response.status === 403) {
+                    showToast("Сервер відхилив пароль адміністратора", "error");
+                    return;
+                }
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
+                }
+
+                // Оновлюємо список із джерела даних, а не довіряємо формату POST-відповіді.
+                const refreshed = await loadPosts();
+                if (!refreshed) {
+                    showToast("Пост надіслано, але список новин не оновився. Перезавантажте сторінку.", "info");
+                    return;
+                }
                 form.reset();
-                document.getElementById("postDialog").close();
-                showToast("Пост опубліковано", "success");
+                const dialog = document.getElementById("postDialog");
+                if (dialog && typeof dialog.close === "function") dialog.close();
+                showToast("Пост успішно опубліковано", "success");
             } catch (error) {
-                showToast("Не вдалося опублікувати пост", "error");
+                console.error("Помилка публікації:", error);
+                showToast("Не вдалося опублікувати пост. Перевірте Worker.", "error");
             } finally {
                 button.disabled = false;
+                button.textContent = "Опублікувати";
             }
         }
 
@@ -771,21 +856,43 @@
         // === ЗАВАНТАЖЕННЯ ПОСТІВ ІЗ ХМАРИ ===
         async function loadPosts() {
             const container = document.getElementById("posts-container");
-            container.innerHTML =
-                '<div class="col-span-full text-center text-slate-400 py-8">Завантаження новин ...</div>';
+            container.textContent = "";
+            const loading = document.createElement("div");
+            loading.className = "col-span-full text-center text-slate-400 py-8";
+            loading.textContent = "Завантаження новин...";
+            container.appendChild(loading);
 
             try {
-                const response = await fetch(API_URL, { cache: "no-cache" });
-                if (!response.ok) {
-                    throw new Error(`HTTP ${response.status}`);
-                }
+                const response = await fetch(API_URL, {
+                    method: "GET",
+                    cache: "no-store",
+                    headers: { "Accept": "application/json" }
+                });
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
                 const data = await response.json();
-                currentPosts = Array.isArray(data) ? data : [];
+                const posts = Array.isArray(data)
+                    ? data
+                    : (data && Array.isArray(data.posts) ? data.posts : null);
+
+                if (!posts) throw new Error("Невідомий формат відповіді API");
+
+                currentPosts = posts
+                    .filter(post => post && typeof post === "object"
+                        && typeof post.title === "string"
+                        && typeof post.content === "string")
+                    .slice(0, 100);
+
                 renderPosts();
+                return true;
             } catch (error) {
                 console.error("Помилка завантаження постів:", error);
-                container.innerHTML =
-                    '<div class="col-span-full text-center text-red-400 py-8">Не вдалося завантажити пости . Перевірте підключення.</div>';
+                container.textContent = "";
+                const message = document.createElement("div");
+                message.className = "col-span-full text-center text-amber-400 py-8";
+                message.textContent = "Не вдалося завантажити новини. Перевірте підключення та спробуйте пізніше.";
+                container.appendChild(message);
+                return false;
             }
         }
 
@@ -800,7 +907,7 @@
 
             let html = "";
             currentPosts.forEach((post) => {
-                const badgeText = post.badge || "Новина";
+                const badgeText = typeof post.badge === "string" ? post.badge : "Новина";
 
                 html += `
                 <div class="glass-card p-6 rounded-3xl border border-slate-800 flex flex-col justify-between relative group">
@@ -808,7 +915,7 @@
                         <div class="flex items-center justify-between mb-4">
                             <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold">${escapeHtml(badgeText)}</span>
                             <div class="flex items-center gap-3">
-                                <span class="text-xs text-slate-500">${escapeHtml(post.date)}</span>
+                                <span class="text-xs text-slate-500">${escapeHtml(post.date || "")}</span>
                                 
                             </div>
                         </div>
@@ -826,7 +933,7 @@
 
         // === БЕЗПЕЧНЕ ЕКРАНУВАННЯ HTML ===
         function escapeHtml(text) {
-            if (!text) return "";
+            if (text === null || text === undefined) return "";
             return String(text)
                 .replace(/&/g, "&amp;")
                 .replace(/</g, "&lt;")
