@@ -81,7 +81,9 @@
     <div class="fixed bottom-10 right-1/4 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
     <!-- Custom Notification Toast (заміна alert/prompt) -->
-    <div id="toastContainer" class="fixed bottom-5 right-5 z-[60] flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+    <div id="toastContainer"
+        class="fixed bottom-5 right-5 z-[60] flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0">
+    </div>
 
     <!-- Navigation Bar -->
     <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-950/80 border-b border-slate-800">
@@ -105,6 +107,7 @@
                 <a href="#posts" class="hover:text-emerald-400 transition-colors">Блог</a>
                 <a href="#roadmap" class="hover:text-emerald-400 transition-colors">Дорожня карта</a>
                 <a href="#faq" class="hover:text-emerald-400 transition-colors">FAQ</a>
+                <a href="https://taurivon.cloud-ip.cc/docs.html" class="hover:text-emerald-400 transition-colors">Документація</a>
                 <a href="#contact" class="hover:text-emerald-400 transition-colors">Контакти</a>
             </nav>
 
@@ -124,13 +127,22 @@
         <!-- Mobile Navigation -->
         <div id="mobileMenu" class="hidden md:hidden border-t border-slate-800 bg-slate-950/95 px-6 py-4">
             <nav class="flex flex-col gap-3 text-sm font-medium text-slate-300">
-                <a href="#about" onclick="closeMobileMenu()" class="py-1.5 hover:text-emerald-400 transition-colors">Про нас</a>
-                <a href="#projects" onclick="closeMobileMenu()" class="py-1.5 hover:text-emerald-400 transition-colors">Проєкти</a>
-                <a href="#software" onclick="closeMobileMenu()" class="py-1.5 hover:text-emerald-400 transition-colors">Софт</a>
-                <a href="#posts" onclick="closeMobileMenu()" class="py-1.5 hover:text-emerald-400 transition-colors">Блог</a>
-                <a href="#roadmap" onclick="closeMobileMenu()" class="py-1.5 hover:text-emerald-400 transition-colors">Дорожня карта</a>
-                <a href="#faq" onclick="closeMobileMenu()" class="py-1.5 hover:text-emerald-400 transition-colors">FAQ</a>
-                <a href="#contact" onclick="closeMobileMenu()" class="py-1.5 hover:text-emerald-400 transition-colors">Контакти</a>
+                <a href="#about" onclick="closeMobileMenu()" class="py-1.5 hover:text-emerald-400 transition-colors">Про
+                    нас</a>
+                <a href="#projects" onclick="closeMobileMenu()"
+                    class="py-1.5 hover:text-emerald-400 transition-colors">Проєкти</a>
+                <a href="#software" onclick="closeMobileMenu()"
+                    class="py-1.5 hover:text-emerald-400 transition-colors">Софт</a>
+                <a href="#posts" onclick="closeMobileMenu()"
+                    class="py-1.5 hover:text-emerald-400 transition-colors">Блог</a>
+                <a href="#roadmap" onclick="closeMobileMenu()"
+                    class="py-1.5 hover:text-emerald-400 transition-colors">Дорожня карта</a>
+                <a href="#faq" onclick="closeMobileMenu()"
+                    class="py-1.5 hover:text-emerald-400 transition-colors">FAQ</a>
+                <a href="https://taurivon.cloud-ip.cc/docs.html" onclick="closeMobileMenu()"
+                    class="py-1.5 hover:text-emerald-400 transition-colors">Документація</a>
+                <a href="#contact" onclick="closeMobileMenu()"
+                    class="py-1.5 hover:text-emerald-400 transition-colors">Контакти</a>
             </nav>
         </div>
     </header>
@@ -280,7 +292,8 @@
                 <p class="text-slate-400 text-sm font-light max-w-xs md:text-right">
                     Завантажуй Python-розробки та запускай у себе.
                 </p>
-                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold">
+                <span
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold">
                     <i class="fa-brands fa-python"></i> Python 3.9+
                 </span>
             </div>
@@ -418,7 +431,8 @@
             </div>
 
             <!-- Картка 5: TAURIVON Browser v0.14.0 -->
-            <div class="glass-card p-8 rounded-3xl border border-slate-800/80 flex flex-col justify-between md:col-span-2">
+            <div
+                class="glass-card p-8 rounded-3xl border border-slate-800/80 flex flex-col justify-between md:col-span-2">
                 <div class="flex items-center gap-5 mb-6">
                     <div
                         class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-blue-600 to-cyan-400 text-white flex items-center justify-center text-3xl font-bold shadow-lg shadow-blue-500/20 shrink-0">
@@ -462,18 +476,25 @@
                 </h2>
                 <h3 class="text-3xl sm:text-4xl font-bold">Оновлення TAURIVON</h3>
             </div>
-            
+
         </div>
 
         <button type="button" onclick="document.getElementById('postDialog').showModal()"
-            class="mb-6 px-4 py-2 rounded-xl border border-slate-800 text-sm text-slate-300 hover:text-emerald-400">Написати пост (Адмін)</button>
-        <dialog id="postDialog" class="w-full max-w-md p-6 rounded-2xl bg-slate-900 text-slate-100 border border-slate-700">
+            class="mb-6 px-4 py-2 rounded-xl border border-slate-800 text-sm text-slate-300 hover:text-emerald-400">Написати
+            пост (Адмін)</button>
+        <dialog id="postDialog"
+            class="w-full max-w-md p-6 rounded-2xl bg-slate-900 text-slate-100 border border-slate-700">
             <form onsubmit="publishPost(event)" class="flex flex-col gap-3">
-                <input name="password" type="password" required placeholder="Пароль" class="p-3 rounded-xl bg-slate-950 border border-slate-800" />
-                <input name="title" required placeholder="Заголовок" class="p-3 rounded-xl bg-slate-950 border border-slate-800" />
-                <textarea name="content" required rows="5" placeholder="Текст посту" class="p-3 rounded-xl bg-slate-950 border border-slate-800"></textarea>
-                <button type="submit" class="py-3 rounded-xl bg-emerald-500 text-slate-950 font-bold">Опублікувати</button>
-                <button type="button" onclick="this.closest('dialog').close()" class="text-sm text-slate-400">Скасувати</button>
+                <input name="password" type="password" required placeholder="Пароль"
+                    class="p-3 rounded-xl bg-slate-950 border border-slate-800" />
+                <input name="title" required placeholder="Заголовок"
+                    class="p-3 rounded-xl bg-slate-950 border border-slate-800" />
+                <textarea name="content" required rows="5" placeholder="Текст посту"
+                    class="p-3 rounded-xl bg-slate-950 border border-slate-800"></textarea>
+                <button type="submit"
+                    class="py-3 rounded-xl bg-emerald-500 text-slate-950 font-bold">Опублікувати</button>
+                <button type="button" onclick="this.closest('dialog').close()"
+                    class="text-sm text-slate-400">Скасувати</button>
             </form>
         </dialog>
 
@@ -568,7 +589,8 @@
                     <i class="fa-solid fa-chevron-down text-emerald-400 text-sm transition-transform duration-200"></i>
                 </button>
                 <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-400 font-light leading-relaxed">
-                    Так, усі представлені розробки (ChatEPT, Security Hub, Calc, Coder, Browser) безкоштовні для завантаження та використання. Код Python-проєктів відкритий у нашому GitHub.
+                    Так, усі представлені розробки (ChatEPT, Security Hub, Calc, Coder, Browser) безкоштовні для
+                    завантаження та використання. Код Python-проєктів відкритий у нашому GitHub.
                 </div>
             </div>
 
@@ -579,18 +601,21 @@
                     <i class="fa-solid fa-chevron-down text-emerald-400 text-sm transition-transform duration-200"></i>
                 </button>
                 <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-400 font-light leading-relaxed">
-                    Встановіть Python версії 3.9 (або новішу). Для TAURIVON Coder додатково встановіть бібліотеку PySide6: <code>pip install PySide6 send2trash</code>.
+                    Встановіть Python версії 3.9 (або новішу). Для TAURIVON Coder додатково встановіть бібліотеку
+                    PySide6: <code>pip install PySide6 send2trash</code>.
                 </div>
             </div>
 
             <div class="glass-card rounded-2xl border border-slate-800 overflow-hidden">
                 <button type="button" onclick="toggleFaq(this)"
                     class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-slate-900/40 transition-colors">
-                    <span class="font-semibold text-slate-100">Чому Windows попереджає про невідомого видавця у TAURIVON Browser?</span>
+                    <span class="font-semibold text-slate-100">Чому Windows попереджає про невідомого видавця у TAURIVON
+                        Browser?</span>
                     <i class="fa-solid fa-chevron-down text-emerald-400 text-sm transition-transform duration-200"></i>
                 </button>
                 <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-400 font-light leading-relaxed">
-                    Проєкт активно розвивається (Етап 3) і ще не має комерційного цифрового підпису. Через це Windows SmartScreen може показувати стандартне попередження для нових виконуваних файлів.
+                    Проєкт активно розвивається (Етап 3) і ще не має комерційного цифрового підпису. Через це Windows
+                    SmartScreen може показувати стандартне попередження для нових виконуваних файлів.
                 </div>
             </div>
 
@@ -601,7 +626,8 @@
                     <i class="fa-solid fa-chevron-down text-emerald-400 text-sm transition-transform duration-200"></i>
                 </button>
                 <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-400 font-light leading-relaxed">
-                    ChatEPT запускається локально у вас на комп'ютері, підтримує українську мову, зберігає контекст розмов і має вбудований математичний калькулятор.
+                    ChatEPT запускається локально у вас на комп'ютері, підтримує українську мову, зберігає контекст
+                    розмов і має вбудований математичний калькулятор.
                 </div>
             </div>
 
@@ -612,7 +638,8 @@
                     <i class="fa-solid fa-chevron-down text-emerald-400 text-sm transition-transform duration-200"></i>
                 </button>
                 <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-400 font-light leading-relaxed">
-                    Напишіть нам на пошту <span class="text-emerald-400">taurivon@ukr.net</span> або скористайтеся кнопкою копіювання в розділі «Контакти» нижче — ми відкриті до співпраці та нових ідей.
+                    Напишіть нам на пошту <span class="text-emerald-400">taurivon@ukr.net</span> або скористайтеся
+                    кнопкою копіювання в розділі «Контакти» нижче — ми відкриті до співпраці та нових ідей.
                 </div>
             </div>
         </div>
@@ -774,7 +801,7 @@
             let html = "";
             currentPosts.forEach((post) => {
                 const badgeText = post.badge || "Новина";
-                
+
                 html += `
                 <div class="glass-card p-6 rounded-3xl border border-slate-800 flex flex-col justify-between relative group">
                     <div>
