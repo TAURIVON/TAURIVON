@@ -251,8 +251,7 @@
                 </div>
                 <h4 class="text-xl font-bold mb-2">ChatEPT AI</h4>
                 <p class="text-slate-400 text-sm font-light leading-relaxed">
-                    Експериментальний локальний ШІ з підтримкою української мови та
-                    глибоким мисленням.
+                    Експериментальний локальний чат-бот на правилах з підтримкою української мови.
                 </p>
             </div>
             <div class="glass-card p-8 rounded-3xl border border-slate-800">
@@ -262,8 +261,7 @@
                 </div>
                 <h4 class="text-xl font-bold mb-2">Security Hub v4.0</h4>
                 <p class="text-slate-400 text-sm font-light leading-relaxed">
-                    Комплексна десктопна система захисту, антивірусного сканування,
-                    моніторингу мережі та карантину.
+                    Навчальна утиліта для базового огляду процесів і мережевих з’єднань. Не замінює антивірус.
                 </p>
             </div>
         </div>
@@ -283,7 +281,7 @@
                     Завантажуй Python-розробки та запускай у себе.
                 </p>
                 <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold">
-                    <i class="fa-brands fa-python"></i> Версія Python: 3.14.5
+                    <i class="fa-brands fa-python"></i> Python 3.9+
                 </span>
             </div>
         </div>
@@ -300,7 +298,7 @@
                     <div>
                         <div
                             class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold mb-2">
-                            Python 3.14.5 • Console App
+                            Python 3.9+ • Console App
                         </div>
 
                         <h4 class="text-xl font-bold">
@@ -335,12 +333,11 @@
                     <div>
                         <div
                             class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 text-blue-400 text-xs font-semibold mb-2">
-                            Python 3.14.5 • CustomTkinter Desktop App
+                            Python 3.9+ • Tkinter Desktop App
                         </div>
                         <h4 class="text-xl font-bold">TAURIVON Security Hub v4.0</h4>
                         <p class="text-slate-400 text-sm font-light mt-1">
-                            Повноцінний десктопний антивірус, захист браузерів, карантин та
-                            монітор мережі.
+                            Огляд процесів і мережевих з’єднань, профілі з PIN. Не є антивірусом.
                         </p>
                     </div>
                 </div>
@@ -364,7 +361,7 @@
                     <div>
                         <div
                             class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 text-xs font-semibold mb-2">
-                            Python 3.14.5 • Desktop App
+                            Python 3.9+ • Desktop App
                         </div>
 
                         <h4 class="text-xl font-bold">TAURIVON Calc v0.1</h4>
@@ -397,7 +394,7 @@
                     <div>
                         <div
                             class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-violet-500/10 text-violet-400 text-xs font-semibold mb-2">
-                            Python 3.14.5 • Desktop App
+                            Python 3.9+ • Desktop App
                         </div>
 
                         <h4 class="text-xl font-bold">TAURIVON Coder v1.3</h4>
@@ -465,16 +462,25 @@
                 </h2>
                 <h3 class="text-3xl sm:text-4xl font-bold">Оновлення TAURIVON</h3>
             </div>
-            <button type="button" onclick="openPostModal()"
-                class="mt-4 md:mt-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-emerald-400 font-semibold text-sm transition-all border border-slate-700">
-                <i class="fa-solid fa-plus"></i> Написати пост (Адмін)
-            </button>
+            
         </div>
+
+        <button type="button" onclick="document.getElementById('postDialog').showModal()"
+            class="mb-6 px-4 py-2 rounded-xl border border-slate-800 text-sm text-slate-300 hover:text-emerald-400">Написати пост (Адмін)</button>
+        <dialog id="postDialog" class="w-full max-w-md p-6 rounded-2xl bg-slate-900 text-slate-100 border border-slate-700">
+            <form onsubmit="publishPost(event)" class="flex flex-col gap-3">
+                <input name="password" type="password" required placeholder="Пароль" class="p-3 rounded-xl bg-slate-950 border border-slate-800" />
+                <input name="title" required placeholder="Заголовок" class="p-3 rounded-xl bg-slate-950 border border-slate-800" />
+                <textarea name="content" required rows="5" placeholder="Текст посту" class="p-3 rounded-xl bg-slate-950 border border-slate-800"></textarea>
+                <button type="submit" class="py-3 rounded-xl bg-emerald-500 text-slate-950 font-bold">Опублікувати</button>
+                <button type="button" onclick="this.closest('dialog').close()" class="text-sm text-slate-400">Скасувати</button>
+            </form>
+        </dialog>
 
         <!-- Posts List Container -->
         <div id="posts-container" class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div class="col-span-full text-center text-slate-400 py-8">
-                Завантаження новин із хмари...
+                Завантаження новин і...
             </div>
         </div>
     </section>
@@ -562,7 +568,7 @@
                     <i class="fa-solid fa-chevron-down text-emerald-400 text-sm transition-transform duration-200"></i>
                 </button>
                 <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-400 font-light leading-relaxed">
-                    Так, усі представлені розробки (ChatEPT, Security Hub, Calc, Coder, Browser) безкоштовні для завантаження та використання. Більшість проєктів мають відкритий код у нашому GitHub.
+                    Так, усі представлені розробки (ChatEPT, Security Hub, Calc, Coder, Browser) безкоштовні для завантаження та використання. Код Python-проєктів відкритий у нашому GitHub.
                 </div>
             </div>
 
@@ -573,7 +579,7 @@
                     <i class="fa-solid fa-chevron-down text-emerald-400 text-sm transition-transform duration-200"></i>
                 </button>
                 <div class="faq-answer hidden px-6 pb-5 text-sm text-slate-400 font-light leading-relaxed">
-                    Встановіть Python версії 3.14.5 (або новішу). Для десктопних програм на кшталт Security Hub v4.0 додатково встановіть бібліотеку <code class="px-1.5 py-0.5 rounded bg-slate-900 text-emerald-400 text-xs">customtkinter</code> командою <code class="px-1.5 py-0.5 rounded bg-slate-900 text-emerald-400 text-xs">pip install customtkinter</code>.
+                    Встановіть Python версії 3.9 (або новішу). Для TAURIVON Coder додатково встановіть бібліотеку PySide6: <code>pip install PySide6 send2trash</code>.
                 </div>
             </div>
 
@@ -666,91 +672,38 @@
         </div>
     </footer>
 
-    <!-- Admin Post Modal -->
-    <div id="postModal" onclick="if (event.target === this) closePostModal()"
-        class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm hidden items-center justify-center p-4">
-        <div class="glass-card w-full max-w-lg rounded-3xl p-6 md:p-8 border border-slate-800 relative">
-            <button type="button" onclick="closePostModal()" class="absolute top-6 right-6 text-slate-400 hover:text-slate-200">
-                <i class="fa-solid fa-xmark text-xl"></i>
-            </button>
-            <h3 class="text-2xl font-bold mb-6">Створити новий пост</h3>
-            <form id="postForm" onsubmit="handleNewPost(event)" class="space-y-4">
-                <div>
-                    <label class="block text-xs uppercase font-semibold text-slate-400 mb-2">Email адміністратора</label>
-                    <input type="email" id="adminEmail" required
-                        class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 text-sm focus:outline-none focus:border-emerald-500"
-                        placeholder="taurivon@ukr.net" />
-                </div>
-                <div>
-                    <label class="block text-xs uppercase font-semibold text-slate-400 mb-2">Пароль</label>
-                    <input type="password" id="adminPassword" required
-                        class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 text-sm focus:outline-none focus:border-emerald-500"
-                        placeholder="Введи пароль" />
-                </div>
-                <div>
-                    <label class="block text-xs uppercase font-semibold text-slate-400 mb-2">Заголовок посту</label>
-                    <input type="text" id="postTitle" required
-                        class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 text-sm focus:outline-none focus:border-emerald-500"
-                        placeholder="Про що цей пост?" />
-                </div>
-                <div>
-                    <label class="block text-xs uppercase font-semibold text-slate-400 mb-2">Текст посту</label>
-                    <textarea id="postContent" required rows="4"
-                        class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 text-sm focus:outline-none focus:border-emerald-500"
-                        placeholder="Напиши свої думки або новину..."></textarea>
-                </div>
-                <button type="submit"
-                    class="w-full py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-sm transition-all shadow-lg shadow-emerald-500/20">
-                    Опублікувати пост
-                </button>
-            </form>
-        </div>
-    </div>
-
-    <!-- Admin Delete Confirmation Modal -->
-    <div id="deleteModal" onclick="if (event.target === this) closeDeleteModal()"
-        class="fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm hidden items-center justify-center p-4">
-        <div class="glass-card w-full max-w-md rounded-3xl p-6 md:p-8 border border-slate-800 relative">
-            <button type="button" onclick="closeDeleteModal()" class="absolute top-6 right-6 text-slate-400 hover:text-slate-200">
-                <i class="fa-solid fa-xmark text-xl"></i>
-            </button>
-            <h3 class="text-xl font-bold mb-2">Видалення посту</h3>
-            <p class="text-slate-400 text-sm mb-5">Введіть пароль адміністратора для підтвердження видалення.</p>
-            <form id="deleteForm" onsubmit="confirmDeletePost(event)" class="space-y-4">
-                <input type="hidden" id="deletePostId" />
-                <div>
-                    <label class="block text-xs uppercase font-semibold text-slate-400 mb-2">Пароль адміністратора</label>
-                    <input type="password" id="deleteAdminPassword" required
-                        class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-slate-100 text-sm focus:outline-none focus:border-red-500"
-                        placeholder="Введи пароль" />
-                </div>
-                <div class="flex gap-3">
-                    <button type="button" onclick="closeDeleteModal()"
-                        class="w-1/2 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-300 font-semibold text-sm transition-colors">
-                        Скасувати
-                    </button>
-                    <button type="submit"
-                        class="w-1/2 py-3 rounded-xl bg-red-500 hover:bg-red-600 text-white font-bold text-sm transition-colors">
-                        Видалити
-                    </button>
-                </div>
-            </form>
-        </div>
-    </div>
-
     <!-- Cloud Database & UI Script -->
     <script>
-        // === НАЛАШТУВАННЯ ХМАРНОЇ БАЗИ ДАНИХ ===
-        const BIN_ID = "6b2637a01b791d55a1fe756c";
-        const API_KEY = "$2a$10$Hz.Qv/IercuBmJT2LPO1Q.BDOnV7qQXVUpEtdSef0d0bTwnbtkmNC";
-        const BIN_URL = `https://api.jsonbin.io/v3/b/${BIN_ID}`;
-
-        // === ДАНІ АДМІНІСТРАТОРА ===
-        const ADMIN_EMAIL = "taurivon@ukr.net";
-        // Пароль за замовчуванням: [не показуємо пароля]
-        const ADMIN_HASH = "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918";
-
+        const API_URL = "https://taurivon-posts.deriyegor0.workers.dev";
         let currentPosts = [];
+
+        async function publishPost(event) {
+            event.preventDefault();
+            const form = event.target;
+            const button = form.querySelector("button[type=submit]");
+            button.disabled = true;
+            try {
+                const res = await fetch(API_URL, {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Authorization": `Bearer ${form.password.value}`,
+                    },
+                    body: JSON.stringify({ title: form.elements.title.value.trim(), content: form.content.value.trim() }),
+                });
+                if (res.status === 401) return showToast("Неправильний пароль", "error");
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                currentPosts = await res.json();
+                renderPosts();
+                form.reset();
+                document.getElementById("postDialog").close();
+                showToast("Пост опубліковано", "success");
+            } catch (error) {
+                showToast("Не вдалося опублікувати пост", "error");
+            } finally {
+                button.disabled = false;
+            }
+        }
 
         // === СПОВІЩЕННЯ (TOAST) ===
         function showToast(message, type = "info") {
@@ -788,59 +741,24 @@
             }
         }
 
-        // === КРИПТОГРАФІЯ SHA-256 ===
-        async function sha256(message) {
-            const msgBuffer = new TextEncoder().encode(message);
-            const hashBuffer = await crypto.subtle.digest("SHA-256", msgBuffer);
-            const hashArray = Array.from(new Uint8Array(hashBuffer));
-            return hashArray.map((b) => b.toString(16).padStart(2, "0")).join("");
-        }
-
-        // === МОДАЛЬНІ ВІКНА ===
-        function openPostModal() {
-            document.getElementById("postModal").classList.remove("hidden");
-            document.getElementById("postModal").classList.add("flex");
-        }
-
-        function closePostModal() {
-            document.getElementById("postModal").classList.add("hidden");
-            document.getElementById("postModal").classList.remove("flex");
-        }
-
-        function openDeleteModal(postId) {
-            document.getElementById("deletePostId").value = postId;
-            document.getElementById("deleteAdminPassword").value = "";
-            document.getElementById("deleteModal").classList.remove("hidden");
-            document.getElementById("deleteModal").classList.add("flex");
-        }
-
-        function closeDeleteModal() {
-            document.getElementById("deleteModal").classList.add("hidden");
-            document.getElementById("deleteModal").classList.remove("flex");
-        }
-
         // === ЗАВАНТАЖЕННЯ ПОСТІВ ІЗ ХМАРИ ===
         async function loadPosts() {
             const container = document.getElementById("posts-container");
             container.innerHTML =
-                '<div class="col-span-full text-center text-slate-400 py-8">Завантаження новин з хмари...</div>';
+                '<div class="col-span-full text-center text-slate-400 py-8">Завантаження новин ...</div>';
 
             try {
-                const response = await fetch(`${BIN_URL}/latest`, {
-    headers: {
-        "X-Access-Key": API_KEY, // або "X-Master-Key"
-    },
-});
+                const response = await fetch(API_URL, { cache: "no-cache" });
                 if (!response.ok) {
                     throw new Error(`HTTP ${response.status}`);
                 }
                 const data = await response.json();
-                currentPosts = Array.isArray(data.record) ? data.record : [];
+                currentPosts = Array.isArray(data) ? data : [];
                 renderPosts();
             } catch (error) {
                 console.error("Помилка завантаження постів:", error);
                 container.innerHTML =
-                    '<div class="col-span-full text-center text-red-400 py-8">Не вдалося завантажити пости з хмари. Перевірте ключі або підключення.</div>';
+                    '<div class="col-span-full text-center text-red-400 py-8">Не вдалося завантажити пости . Перевірте підключення.</div>';
             }
         }
 
@@ -856,7 +774,7 @@
             let html = "";
             currentPosts.forEach((post) => {
                 const badgeText = post.badge || "Новина";
-                const safeId = encodeURIComponent(String(post.id ?? ""));
+                
                 html += `
                 <div class="glass-card p-6 rounded-3xl border border-slate-800 flex flex-col justify-between relative group">
                     <div>
@@ -864,9 +782,7 @@
                             <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-semibold">${escapeHtml(badgeText)}</span>
                             <div class="flex items-center gap-3">
                                 <span class="text-xs text-slate-500">${escapeHtml(post.date)}</span>
-                                <button type="button" onclick="openDeleteModal(decodeURIComponent('${safeId}'))" title="Видалити пост (Адмін)" class="text-slate-600 hover:text-red-400 transition-colors">
-                                    <i class="fa-solid fa-trash-can"></i>
-                                </button>
+                                
                             </div>
                         </div>
                         <h4 class="text-xl font-bold mb-3">${escapeHtml(post.title)}</h4>
@@ -874,101 +790,11 @@
                     </div>
                     <div class="flex items-center gap-3 pt-4 border-t border-slate-800/80 text-xs text-slate-400">
                         <div class="w-7 h-7 rounded-full bg-emerald-500 text-slate-950 font-bold flex items-center justify-center">Є</div>
-                        <span>Автор: Дерій Єгор (${escapeHtml(post.email)})</span>
+                        <span>Автор: Дерій Єгор</span>
                     </div>
                 </div>`;
             });
             container.innerHTML = html;
-        }
-
-        // === СИНХРОНІЗАЦІЯ З ХМАРОЮ ===
-        async function syncPostsToCloud() {
-            const response = await fetch(BIN_URL, {
-                method: "PUT",
-                headers: {
-                    "Content-Type": "application/json",
-                    "X-Master-Key": API_KEY,
-                },
-                body: JSON.stringify(currentPosts),
-            });
-            if (!response.ok) {
-                throw new Error("Помилка збереження в хмару");
-            }
-        }
-
-        // === СТВОРЕННЯ НОВОГО ПОСТУ ===
-        async function handleNewPost(event) {
-            event.preventDefault();
-            const email = document.getElementById("adminEmail").value.trim();
-            const password = document.getElementById("adminPassword").value.trim();
-            const title = document.getElementById("postTitle").value.trim();
-            const content = document.getElementById("postContent").value.trim();
-
-            const hashedPassword = await sha256(password);
-            if (email !== ADMIN_EMAIL || hashedPassword !== ADMIN_HASH) {
-                showToast("Неправильний email або пароль адміністратора!", "error");
-                return;
-            }
-
-            const submitBtn = event.currentTarget.querySelector('button[type="submit"]');
-            const originalBtnText = submitBtn.innerText;
-            submitBtn.innerText = "Публікація...";
-            submitBtn.disabled = true;
-
-            const newPost = {
-                id: Date.now().toString(),
-                title,
-                content,
-                email,
-                badge: "Реліз / Новина",
-                date: new Date().toLocaleDateString("uk-UA", {
-                    day: "numeric",
-                    month: "long",
-                    year: "numeric",
-                }),
-            };
-
-            try {
-                currentPosts.unshift(newPost);
-                await syncPostsToCloud();
-                document.getElementById("postForm").reset();
-                closePostModal();
-                renderPosts();
-                showToast("Пост успішно опубліковано!", "success");
-            } catch (error) {
-                showToast("Не вдалося опублікувати пост у хмару.", "error");
-                currentPosts.shift();
-            } finally {
-                submitBtn.innerText = originalBtnText;
-                submitBtn.disabled = false;
-            }
-        }
-
-        // === ПІДТВЕРДЖЕННЯ ВИДАЛЕННЯ ПОСТУ ===
-        async function confirmDeletePost(event) {
-            event.preventDefault();
-            const postId = document.getElementById("deletePostId").value;
-            const password = document.getElementById("deleteAdminPassword").value.trim();
-
-            const hashedPassword = await sha256(password);
-            if (hashedPassword !== ADMIN_HASH) {
-                showToast("Неправильний пароль! Видалення скасовано.", "error");
-                return;
-            }
-
-            const backupPosts = [...currentPosts];
-            currentPosts = currentPosts.filter((p) => String(p.id) !== String(postId));
-            closeDeleteModal();
-            renderPosts();
-
-            try {
-                await syncPostsToCloud();
-                showToast("Пост видалено.", "success");
-            } catch (error) {
-                showToast("Помилка при видаленні з хмари.", "error");
-                currentPosts = backupPosts;
-                renderPosts();
-            }
         }
 
         // === БЕЗПЕЧНЕ ЕКРАНУВАННЯ HTML ===
