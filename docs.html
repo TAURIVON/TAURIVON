@@ -1,96 +1,257 @@
+
 <!doctype html>
 <html lang="uk">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TAURIVON ♉ Інструкції</title>
+<meta name="description" content="Офіційна документація TAURIVON: інструкції для ChatEPT, Calc, Coder, Browser та Security Hub.">
+<title>TAURIVON ♉ — Документація</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#04110e;--ink:#e6f4ef;--mute:#9dbbb0;--em:#34d399;--line:#163a30}
-html{scroll-behavior:smooth}
+:root{--bg:#04110e;--ink:#e6f4ef;--mute:#9dbbb0;--em:#34d399;--line:#163a30;--panel:#0b201a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:75px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif}
-main{max-width:720px;margin:auto;padding:24px 20px 64px}
+main{max-width:850px;margin:auto;padding:24px 20px 64px}
 a{color:var(--em);text-underline-offset:3px}
 a:focus-visible{outline:2px solid var(--em);outline-offset:3px}
-h1,h2{font-family:Unbounded,system-ui,sans-serif;line-height:1.2}
-h1{font-size:clamp(2.2rem,10vw,4.5rem);margin:56px 0 4px;color:var(--em)}
-h1+p{font-size:1.2rem;color:var(--mute);margin:0 0 32px}
-h2{font-size:1.4rem;margin:0 0 12px}
-nav{position:sticky;top:0;background:var(--bg);display:flex;gap:20px;overflow-x:auto;padding:14px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.3}
+h1{font-size:clamp(2.2rem,10vw,4.5rem);margin:45px 0 4px;color:var(--em)}
+h1+p{font-size:1.2rem;color:var(--mute);margin:0 0 28px}
+h2{font-size:1.35rem;margin:0 0 12px}
+h3{font-size:1.05rem;margin:24px 0 8px}
+nav{position:sticky;top:0;z-index:10;background:#04110ef5;display:flex;gap:20px;overflow-x:auto;padding:14px 0;border-bottom:1px solid var(--line);white-space:nowrap}
 nav a{text-decoration:none;font-weight:600}
-section{padding:40px 0 24px;border-bottom:1px solid var(--line);scroll-margin-top:56px}
-li{margin:6px 0}
+section{padding:38px 0 24px;border-bottom:1px solid var(--line);scroll-margin-top:65px}
+li{margin:7px 0}
 li::marker{color:var(--em)}
-code{background:#0c2a22;border:1px solid var(--line);border-radius:6px;padding:2px 7px;overflow-wrap:anywhere}
+code{background:#0c2a22;border:1px solid var(--line);border-radius:6px;padding:2px 7px;overflow-wrap:anywhere;color:#d1fae5}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:16px 0;color:var(--mute)}
+footer{padding-top:28px;color:var(--mute)}
 </style>
 </head>
 <body>
 <main>
-<p><a href="index.html">← На головну</a></p>
+
+<p><a href="index.html">← На головну</a> · <a href="security.html">Безпека та конфіденційність →</a></p>
+
 <h1>TAURIVON ♉</h1>
-<p>Як користуватися нашими програмами</p>
-<nav><a href="#start">Початок</a><a href="#chatept">ChatEPT</a><a href="#calc">Math Engine</a><a href="#coder">Coder</a><a href="#hub">Security Hub</a><a href="#help">Допомога</a></nav>
+<p>Офіційна документація та інструкції користувача</p>
+
+<nav>
+<a href="#start">Початок</a>
+<a href="#chatept">ChatEPT</a>
+<a href="#calc">Calc</a>
+<a href="#coder">Coder</a>
+<a href="#browser">Browser</a>
+<a href="#hub">Security Hub</a>
+<a href="#updates">Оновлення</a>
+<a href="#help">Допомога</a>
+</nav>
 
 <section id="start">
-<h2>Перший запуск</h2>
+<h2>1. Перший запуск</h2>
 <ol>
-<li>Встановіть Python 3.9 або новіший із <a href="https://www.python.org/downloads/">python.org</a>. У Windows позначте «Add Python to PATH».</li>
-<li>Завантажте потрібну програму з головної сторінки.</li>
-<li>Відкрийте термінал у папці з файлом і виконайте <code>python назва_файлу.py</code>.</li>
+<li>Встановіть Python 3.9 або новіший із <a href="https://www.python.org/downloads/">офіційного сайту Python</a>.</li>
+<li>Під час встановлення Windows позначте «Add Python to PATH».</li>
+<li>Завантажте потрібну програму з <a href="index.html#software">головної сторінки TAURIVON</a> або <a href="https://github.com/TAURIVON/TAURIVON-CORE">офіційного GitHub</a>.</li>
+<li>Відкрийте термінал у папці з файлом і виконайте команду запуску з відповідного розділу.</li>
 </ol>
+<div class="note">
+Завантажуйте програми лише з офіційних ресурсів TAURIVON.
+</div>
 </section>
 
 <section id="chatept">
-<h2>ChatEPT</h2>
-<p>Простий чат-бот на правилах. Напишіть повідомлення й натисніть Enter.</p>
+<h2>2. ChatEPT v0.3.2</h2>
+
+<p><strong>Що таке ChatEPT?</strong></p>
+<p>ChatEPT — експериментальний локальний чат-бот на правилах і заздалегідь написаних шаблонах відповідей. Це не велика мовна модель і не нейромережа рівня ChatGPT. Бот розпізнає окремі фрази, підтримує базові діалоги та прості обчислення.</p>
+
+<h3>Запуск</h3>
+<pre>python chatept.v0.3.2.py</pre>
+
+<h3>Приклади</h3>
 <ul>
-<li>Запам’ятати ім’я: <code>Мене звати Оля</code></li>
-<li>Порахувати: <code>скільки буде 2+2?</code></li>
-<li>Команди: <code>/help</code>, <code>/history</code>, <code>/clear</code> (стерти пам’ять), <code>/time</code>, <code>/about</code>, <code>/exit</code></li>
+<li>Запам'ятати ім'я: <code>Мене звати Оля</code></li>
+<li>Обчислення: <code>скільки буде 2+2?</code></li>
+<li>Попросити допомогу: <code>/help</code></li>
 </ul>
-<p>Розмови зберігаються на вашому комп’ютері у файлі <code>chatept_memory.json</code>.</p>
+
+<h3>Команди</h3>
+<ul>
+<li><code>/help</code> — список команд.</li>
+<li><code>/history</code> — перегляд історії.</li>
+<li><code>/clear</code> — очищення збереженої пам'яті.</li>
+<li><code>/time</code> — поточний час.</li>
+<li><code>/about</code> — інформація про програму.</li>
+<li><code>/exit</code> — вихід.</li>
+</ul>
+
+<p>Дані пам'яті зберігаються локально у файлі <code>chatept_memory.json</code> у робочій папці програми. Не записуйте туди паролі або іншу конфіденційну інформацію.</p>
 </section>
 
 <section id="calc">
-<h2>Math Engine</h2>
-<p>Введіть вираз і натисніть Enter. Клавіша Esc очищає поле.</p>
+<h2>3. TAURIVON Calc v0.1 — Math Engine</h2>
+
+<p>Графічний калькулятор для математичних обчислень. Використовує Python Tkinter.</p>
+
+<h3>Запуск</h3>
+<pre>python taurivon_calc_v0.1.py</pre>
+
+<h3>Приклади виразів</h3>
 <ul>
+<li>Дріб: <code>1/2 + 3/4</code></li>
 <li>Мішане число: <code>2 1/3 + 1/2</code></li>
 <li>Відсоток: <code>200 * 15%</code></li>
-<li>Степінь (лише цілий): <code>(3/4)^2 + 2^3</code></li>
+<li>Степінь: <code>(3/4)^2 + 2^3</code></li>
+<li>Множення: <code>2(3+4)</code></li>
 </ul>
+
+<p>Натисніть Enter для обчислення. Esc очищає поле введення.</p>
+<p>Історія містить до 30 останніх обчислень у поточному сеансі. Після закриття програми вона очищується.</p>
 </section>
 
 <section id="coder">
-<h2>Coder</h2>
-<p>Перед першим запуском виконайте <code>pip install PySide6 send2trash</code>.</p>
+<h2>4. TAURIVON Coder v1.3</h2>
+
+<p>Перед першим запуском встановіть необхідні бібліотеки:</p>
+<pre>python -m pip install PySide6 send2trash</pre>
+
+<h3>Як користуватися</h3>
 <ol>
-<li>Відкрийте файл або створіть новий і виберіть мову.</li>
-<li>Напишіть код і натисніть F5.</li>
-<li>Щоб зупинити програму, натисніть «Стоп».</li>
+<li>Запустіть <code>taurivon_coder_v1.3.py</code>.</li>
+<li>Відкрийте файл або створіть новий.</li>
+<li>Виберіть потрібну мову програмування.</li>
+<li>Напишіть або відредагуйте код.</li>
+<li>Натисніть F5 для запуску.</li>
+<li>Щоб завершити виконання, натисніть «Стоп».</li>
 </ol>
-<p>Для запуску JavaScript потрібен Node.js. Без <code>send2trash</code> файли видаляються назавжди.</p>
+
+<p>Для запуску JavaScript потрібен встановлений <a href="https://nodejs.org/">Node.js</a>, доступний через PATH.</p>
+
+<div class="note">
+Уважно перевіряйте файли перед видаленням або зміною. Якщо бібліотека send2trash недоступна, поведінка видалення може відрізнятися.
+</div>
+</section>
+
+<section id="browser">
+<h2>5. TAURIVON Browser v0.14.0</h2>
+
+<p>TAURIVON Browser — браузер для Windows із підтримкою вкладок, історії, закладок, завантажень та системи Python-плагінів.</p>
+
+<h3>Встановлення</h3>
+<ol>
+<li>Перейдіть на <a href="https://github.com/TAURIVON/TAURIVON-CORE/releases/tag/0.14.0">сторінку релізу Browser v0.14.0</a>.</li>
+<li>Знайдіть інсталятор у розділі Assets.</li>
+<li>Завантажте та запустіть інсталятор.</li>
+<li>Після завершення встановлення відкрийте TAURIVON Browser.</li>
+</ol>
+
+<h3>Основні функції</h3>
+<ul>
+<li>Адресний рядок — відкриття сайтів.</li>
+<li>Вкладки — робота з кількома сторінками.</li>
+<li>Історія — перегляд відвіданих сторінок.</li>
+<li>Закладки — збереження потрібних сайтів.</li>
+<li>Завантаження — керування завантаженими файлами.</li>
+<li>Плагіни — розширення функцій браузера.</li>
+</ul>
+
+<h3>Папка профілю</h3>
+<p>Дані профілю браузера зберігаються у:</p>
+<pre>%USERPROFILE%\.taurivon</pre>
+
+<p>Серед файлів і папок можуть бути:</p>
+<ul>
+<li><code>browser_settings.json</code> — налаштування.</li>
+<li><code>index.db</code> — база даних браузера.</li>
+<li><code>plugins</code> — папка Python-плагінів.</li>
+</ul>
+
+<h3>Встановлення плагінів</h3>
+<ol>
+<li>Підготуйте Python-файл сумісного плагіна.</li>
+<li>Помістіть його у <code>%USERPROFILE%\.taurivon\plugins</code>.</li>
+<li>Перезапустіть браузер.</li>
+</ol>
+
+<div class="note">
+Увага! Python-плагіни можуть виконувати код із правами користувача. Встановлюйте лише ті плагіни, яким довіряєте.
+</div>
+
+<h3>Оновлення Browser</h3>
+<ol>
+<li>Перейдіть на <a href="https://github.com/TAURIVON/TAURIVON-CORE/releases">сторінку релізів GitHub</a>.</li>
+<li>Знайдіть найновішу версію.</li>
+<li>Завантажте інсталятор із Assets.</li>
+<li>Закрийте браузер і запустіть новий інсталятор.</li>
+<li>Перевірте, чи запускається оновлена версія.</li>
+</ol>
+
+<p>Не видаляйте папку <code>%USERPROFILE%\.taurivon</code> під час звичайного оновлення, якщо хочете зберегти профіль і налаштування.</p>
 </section>
 
 <section id="hub">
-<h2>Security Hub (Windows)</h2>
+<h2>6. TAURIVON Security Hub v4.0</h2>
+
+<p>Навчальна утиліта для базового огляду процесів, мережевих з'єднань і деяких системних параметрів Windows.</p>
+
 <ol>
-<li>Створіть PIN адміністратора під час першого запуску.</li>
-<li>Виберіть перевірку зліва.</li>
-<li>Прочитайте результат у журналі праворуч.</li>
+<li>Під час першого запуску створіть PIN адміністратора.</li>
+<li>Виберіть потрібну перевірку.</li>
+<li>Перегляньте результат у журналі.</li>
 </ol>
-<p><strong>Важливо:</strong> це не антивірус. Програма нічого не блокує, а дитячий профіль можна обійти.</p>
+
+<p>Налаштування зберігаються у файлі <code>taurivon_sec_config.json</code> у робочій папці програми.</p>
+
+<div class="note">
+<strong>Важливо:</strong> Security Hub не є повноцінним антивірусом або брандмауером. Він не гарантує блокування загроз і не замінює засоби захисту Windows.
+</div>
+</section>
+
+<section id="updates">
+<h2>7. Як встановлювати оновлення</h2>
+
+<ol>
+<li>Відкрийте <a href="https://github.com/TAURIVON/TAURIVON-CORE/releases">офіційні GitHub Releases</a>.</li>
+<li>Знайдіть потрібну програму та перевірте номер версії.</li>
+<li>Прочитайте опис змін у релізі.</li>
+<li>Завантажте новий файл або інсталятор.</li>
+<li>Закрийте програму перед оновленням.</li>
+<li>Зробіть резервну копію важливих налаштувань і даних.</li>
+<li>Встановіть нову версію та перевірте її роботу.</li>
+</ol>
+
+<div class="note">
+Не завантажуйте оновлення з невідомих сайтів. Не видаляйте локальні файли пам'яті та профілю, якщо хочете зберегти свої дані.
+</div>
+</section>
+
+<section id="privacy">
+<h2>8. Безпека та конфіденційність</h2>
+<p>Інформація про локальне зберігання даних, мережеві функції та рекомендації з безпечного використання програм TAURIVON.</p>
+<p><a href="security.html">Відкрити сторінку «Безпека та конфіденційність» →</a></p>
 </section>
 
 <section id="help">
-<h2>Якщо не запускається</h2>
+<h2>9. Якщо програма не запускається</h2>
 <ul>
-<li><code>python</code> не знайдено: спробуйте <code>py назва_файлу.py</code> або перевстановіть Python із позначкою PATH.</li>
-<li><code>No module named PySide6</code>: виконайте команду встановлення з розділу Coder.</li>
-<li>Інші питання: <a href="mailto:taurivon@ukr.net">taurivon@ukr.net</a></li>
+<li><code>python</code> не знайдено — спробуйте <code>py назва_файлу.py</code> або перевірте PATH.</li>
+<li><code>No module named PySide6</code> — встановіть бібліотеки командою з розділу Coder.</li>
+<li>Browser не запускається — перевірте інсталяцію та збережіть текст помилки.</li>
+<li>Переконайтеся, що встановлені всі необхідні залежності.</li>
+<li>Інші питання: <a href="mailto:taurivon@ukr.net">taurivon@ukr.net</a>.</li>
 </ul>
 </section>
+
+<footer>
+<p><a href="index.html">На головну</a> · <a href="security.html">Безпека та конфіденційність</a></p>
+<p>TAURIVON Team · Technology of the Future · © 2026 TAURIVON</p>
+</footer>
+
 </main>
 </body>
 </html>
