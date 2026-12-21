@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAURIVON ♉ Інструкції</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#04110e;--ink:#e6f4ef;--mute:#9dbbb0;--em:#34d399;--line:#163a30}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif}
+main{max-width:720px;margin:auto;padding:24px 20px 64px}
+a{color:var(--em);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--em);outline-offset:3px}
+h1,h2{font-family:Unbounded,system-ui,sans-serif;line-height:1.2}
+h1{font-size:clamp(2.2rem,10vw,4.5rem);margin:56px 0 4px;color:var(--em)}
+h1+p{font-size:1.2rem;color:var(--mute);margin:0 0 32px}
+h2{font-size:1.4rem;margin:0 0 12px}
+nav{position:sticky;top:0;background:var(--bg);display:flex;gap:20px;overflow-x:auto;padding:14px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+nav a{text-decoration:none;font-weight:600}
+section{padding:40px 0 24px;border-bottom:1px solid var(--line);scroll-margin-top:56px}
+li{margin:6px 0}
+li::marker{color:var(--em)}
+code{background:#0c2a22;border:1px solid var(--line);border-radius:6px;padding:2px 7px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<p><a href="index.html">← На головну</a></p>
+<h1>TAURIVON ♉</h1>
+<p>Як користуватися нашими програмами</p>
+<nav><a href="#start">Початок</a><a href="#chatept">ChatEPT</a><a href="#calc">Math Engine</a><a href="#coder">Coder</a><a href="#hub">Security Hub</a><a href="#help">Допомога</a></nav>
+
+<section id="start">
+<h2>Перший запуск</h2>
+<ol>
+<li>Встановіть Python 3.9 або новіший із <a href="https://www.python.org/downloads/">python.org</a>. У Windows позначте «Add Python to PATH».</li>
+<li>Завантажте потрібну програму з головної сторінки.</li>
+<li>Відкрийте термінал у папці з файлом і виконайте <code>python назва_файлу.py</code>.</li>
+</ol>
+</section>
+
+<section id="chatept">
+<h2>ChatEPT</h2>
+<p>Простий чат-бот на правилах. Напишіть повідомлення й натисніть Enter.</p>
+<ul>
+<li>Запам’ятати ім’я: <code>Мене звати Оля</code></li>
+<li>Порахувати: <code>скільки буде 2+2?</code></li>
+<li>Команди: <code>/help</code>, <code>/history</code>, <code>/clear</code> (стерти пам’ять), <code>/time</code>, <code>/about</code>, <code>/exit</code></li>
+</ul>
+<p>Розмови зберігаються на вашому комп’ютері у файлі <code>chatept_memory.json</code>.</p>
+</section>
+
+<section id="calc">
+<h2>Math Engine</h2>
+<p>Введіть вираз і натисніть Enter. Клавіша Esc очищає поле.</p>
+<ul>
+<li>Мішане число: <code>2 1/3 + 1/2</code></li>
+<li>Відсоток: <code>200 * 15%</code></li>
+<li>Степінь (лише цілий): <code>(3/4)^2 + 2^3</code></li>
+</ul>
+</section>
+
+<section id="coder">
+<h2>Coder</h2>
+<p>Перед першим запуском виконайте <code>pip install PySide6 send2trash</code>.</p>
+<ol>
+<li>Відкрийте файл або створіть новий і виберіть мову.</li>
+<li>Напишіть код і натисніть F5.</li>
+<li>Щоб зупинити програму, натисніть «Стоп».</li>
+</ol>
+<p>Для запуску JavaScript потрібен Node.js. Без <code>send2trash</code> файли видаляються назавжди.</p>
+</section>
+
+<section id="hub">
+<h2>Security Hub (Windows)</h2>
+<ol>
+<li>Створіть PIN адміністратора під час першого запуску.</li>
+<li>Виберіть перевірку зліва.</li>
+<li>Прочитайте результат у журналі праворуч.</li>
+</ol>
+<p><strong>Важливо:</strong> це не антивірус. Програма нічого не блокує, а дитячий профіль можна обійти.</p>
+</section>
+
+<section id="help">
+<h2>Якщо не запускається</h2>
+<ul>
+<li><code>python</code> не знайдено: спробуйте <code>py назва_файлу.py</code> або перевстановіть Python із позначкою PATH.</li>
+<li><code>No module named PySide6</code>: виконайте команду встановлення з розділу Coder.</li>
+<li>Інші питання: <a href="mailto:taurivon@ukr.net">taurivon@ukr.net</a></li>
+</ul>
+</section>
+</main>
+</body>
+</html>
