@@ -6,36 +6,49 @@
 <meta name="description" content="Інструкції TAURIVON: ChatEPT, Calc, Coder, Browser, Launcher та Security Hub.">
 <title>TAURIVON ♉ Інструкції</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#04110e;--ink:#e6f4ef;--mute:#9dbbb0;--em:#34d399;--line:#163a30;--box:#0b201a}
+:root{color-scheme:dark;--bg:#070b1a;--card:#10172f;--line:#232e56;--text:#e8ecf8;--mute:#9aa6c6;--green:#34d399;--gold:#fbbf24}
+:root.light{color-scheme:light;--bg:#f4f6ff;--card:#fff;--line:#cdd5ee;--text:#111936;--mute:#4a567a;--green:#047857;--gold:#b45309}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif}
-main{max-width:800px;margin:auto;padding:24px 20px 64px}
-a{color:var(--em);text-underline-offset:3px}
-a:focus-visible{outline:2px solid var(--em);outline-offset:3px}
-h1,h2{font-family:Unbounded,system-ui,sans-serif;line-height:1.3}
-h1{font-size:clamp(2.2rem,10vw,4rem);margin:36px 0 0;color:var(--em)}
-h2{font-size:1.25rem;margin:0 0 10px}
-nav{position:sticky;top:0;background:var(--bg);display:flex;gap:20px;overflow-x:auto;padding:14px 0;border-bottom:1px solid var(--line);white-space:nowrap}
-nav a{text-decoration:none;font-weight:600}
-section{padding:28px 0;border-bottom:1px solid var(--line)}
-li::marker{color:var(--em)}
-code{background:var(--box);border:1px solid var(--line);border-radius:6px;padding:1px 6px;overflow-wrap:anywhere}
-.note{background:var(--box);border-left:3px solid var(--em);padding:10px 14px;color:var(--mute)}
-footer{padding-top:24px;color:var(--mute)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:radial-gradient(800px 500px at 90% 0,#25205c44,transparent),var(--bg);color:var(--text);font:16px/1.7 Inter,system-ui,sans-serif}
+main{max-width:820px;margin:auto;padding:24px 20px 64px}
+a{color:var(--green);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2{font-family:Unbounded,Inter,sans-serif;line-height:1.3}
+h1{font-size:clamp(2rem,8vw,3.2rem);margin:28px 0 0}
+h2{font-size:1.2rem;margin:0 0 10px}
+p,li{color:var(--mute)}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:12px 0;white-space:nowrap}
+nav a{text-decoration:none;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:4px 14px}
+nav a:hover{border-color:var(--green)}
+section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin-top:20px}
+section:target{border-color:var(--gold)}
+code{border:1px solid var(--line);border-radius:6px;padding:1px 6px;overflow-wrap:anywhere;color:var(--text)}
+button,input{font:inherit;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px}
+button{cursor:pointer}
+input{width:100%;margin-top:12px}
+.copy{font-size:.8rem;padding:2px 10px;margin-left:6px}
+.note{border-left:3px solid var(--gold);padding-left:14px}
+.bar{display:flex;justify-content:space-between;align-items:center}
+#progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 0;transform:scaleX(0);background:var(--gold);z-index:3}
+@media(prefers-reduced-motion:no-preference){section,h1{animation:up .6s both}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@keyframes up{from{opacity:0;transform:translateY(20px)}}
 </style>
 </head>
 <body>
+<div id="progress" aria-hidden="true"></div>
 <main>
-<p><a href="index.html">← На головну</a></p>
+<div class="bar"><a href="index.html">← На головну</a><button id="theme" aria-label="Змінити тему">◐</button></div>
 <h1>TAURIVON ♉</h1>
 <p>Інструкції користувача</p>
+<input id="find" type="search" aria-label="Пошук в інструкціях" placeholder="Пошук: PIN, плагіни, PySide6…">
 <nav>
 <a href="#start">Початок</a><a href="#chatept">ChatEPT</a><a href="#calc">Calc</a><a href="#coder">Coder</a><a href="#browser">Browser</a><a href="#launcher">Launcher</a><a href="#hub">Security Hub</a><a href="#updates">Оновлення</a><a href="#help">Допомога</a>
 </nav>
+<p id="none" role="status"></p>
 
 <section id="start">
 <h2>Перший запуск</h2>
@@ -44,21 +57,21 @@ footer{padding-top:24px;color:var(--mute)}
 
 <section id="chatept">
 <h2>ChatEPT v0.3.2</h2>
-<p>Локальний чат-бот на правилах і шаблонах, не нейромережа. Запуск: <code>python chatept.v0.3.2.py</code></p>
+<p>Локальний чат-бот на правилах і шаблонах, не нейромережа. Запуск: <code class="run">python chatept.v0.3.2.py</code></p>
 <p>Команди: <code>/help</code>, <code>/history</code>, <code>/clear</code>, <code>/time</code>, <code>/about</code>, <code>/exit</code>.</p>
 <p>Пам’ять зберігається у <code>chatept_memory.json</code>. Не записуйте туди паролі.</p>
 </section>
 
 <section id="calc">
 <h2>Calc v0.1</h2>
-<p>Калькулятор на Tkinter. Запуск: <code>python taurivon_calc_v0.1.py</code></p>
+<p>Калькулятор на Tkinter. Запуск: <code class="run">python taurivon_calc_v0.1.py</code></p>
 <p>Приклади: <code>2 1/3 + 1/2</code>, <code>200 * 15%</code>, <code>2(3+4)</code>. Enter обчислює, Esc очищає поле.</p>
 <p>До 30 обчислень в історії, вона очищується після закриття.</p>
 </section>
 
 <section id="coder">
 <h2>Coder v1.3</h2>
-<p>Бібліотеки: <code>python -m pip install PySide6 send2trash</code></p>
+<p>Бібліотеки: <code class="run">python -m pip install PySide6 send2trash</code></p>
 <p>Запустіть <code>taurivon_coder_v1.3.py</code>, відкрийте файл і натисніть F5. Кнопка «Стоп» завершує виконання. Для JavaScript потрібен <a href="https://nodejs.org/">Node.js</a>.</p>
 <p class="note">Перевіряйте файли перед видаленням або зміною.</p>
 </section>
@@ -67,8 +80,8 @@ footer{padding-top:24px;color:var(--mute)}
 <h2>Browser v0.14.2</h2>
 <p>Браузер для Windows із власним пошуком, вкладками, закладками, історією та Python-плагінами.</p>
 <ol>
-<li>Відкрийте <a href="https://github.com/TAURIVON/TAURIVON-CORE/releases/tag/1.4.2">сторінку релізу</a>.</li>
-<li>Завантажте з Assets <code>TAURIVON_Setup_0.14.2.exe</code> і запустіть.</li>
+<li>Завантажте <a href="https://github.com/TAURIVON/TAURIVON-CORE/releases/download/1.4.2/TAURIVON_Setup_0.14.2.exe">TAURIVON_Setup_0.14.2.exe</a>.</li>
+<li>Запустіть інсталятор.</li>
 </ol>
 <p>Дані зберігаються в <code>%USERPROFILE%\.taurivon</code>. Плагіни копіюйте в підпапку <code>plugins</code> і перезапускайте браузер.</p>
 <p class="note">Плагін має ті самі права, що й браузер. Встановлюйте лише код, якому довіряєте.</p>
@@ -90,7 +103,7 @@ footer{padding-top:24px;color:var(--mute)}
 <section id="hub">
 <h2>Security Hub v4.0</h2>
 <p>Навчальна утиліта для огляду процесів, мережевих з’єднань і параметрів Windows. Створіть PIN, виберіть перевірку та перегляньте журнал. Налаштування: <code>taurivon_sec_config.json</code>.</p>
-<p><a href="index.html#security">Завантажити Security Hub</a></p>
+<p><a href="index.html#software">Завантажити Security Hub</a></p>
 <p class="note">Це не антивірус і не брандмауер. Утиліта не замінює захист Windows.</p>
 </section>
 
@@ -103,7 +116,7 @@ footer{padding-top:24px;color:var(--mute)}
 <h2>Якщо не запускається</h2>
 <ul>
 <li><code>python</code> не знайдено: спробуйте <code>py назва_файлу.py</code> або перевірте PATH.</li>
-<li><code>No module named PySide6</code>: <code>python -m pip install PySide6</code>.</li>
+<li><code>No module named PySide6</code>: <code class="run">python -m pip install PySide6</code></li>
 <li>Інші питання: <a href="mailto:taurivon@ukr.net">taurivon@ukr.net</a>.</li>
 </ul>
 </section>
@@ -113,5 +126,35 @@ footer{padding-top:24px;color:var(--mute)}
 <p>TAURIVON Team, © 2026 TAURIVON</p>
 </footer>
 </main>
+<script>
+const root=document.documentElement;
+try{root.classList.toggle('light',localStorage.theme==='light')}catch{}
+document.getElementById('theme').onclick=()=>{
+const l=root.classList.toggle('light');
+try{localStorage.theme=l?'light':'dark'}catch{}
+};
+document.querySelectorAll('.run').forEach(code=>{
+const b=document.createElement('button');
+b.className='copy';b.type='button';b.textContent='Копіювати';
+b.onclick=async()=>{
+try{await navigator.clipboard.writeText(code.textContent);b.textContent='Скопійовано'}catch{b.textContent='Скопіюйте вручну'}
+setTimeout(()=>b.textContent='Копіювати',2000);
+};
+code.after(b);
+});
+document.getElementById('find').oninput=e=>{
+const q=e.target.value.trim().toLowerCase();
+let n=0;
+document.querySelectorAll('section').forEach(s=>{
+s.hidden=!s.textContent.toLowerCase().includes(q);
+if(!s.hidden)n++;
+});
+document.getElementById('none').textContent=n?'':'Нічого не знайдено. Спробуйте інше слово.';
+};
+addEventListener('scroll',()=>{
+const max=root.scrollHeight-innerHeight;
+document.getElementById('progress').style.transform=`scaleX(${max?scrollY/max:0})`;
+},{passive:true});
+</script>
 </body>
 </html>
