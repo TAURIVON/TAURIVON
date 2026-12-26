@@ -4,7 +4,7 @@ TECHNOLOGY OF THE FUTURE
 
 Технологічна компанія майбутнього
 
-🌐 Official Website: https://taurivon.cloud-ip.cc/
+🌐 Official Website: https://taurivon.dev/
 
 ⸻
 
@@ -50,7 +50,7 @@ python --version
 
 OFFICIAL LINKS
 
-* Website: https://taurivon.cloud-ip.cc/
+* Website: https://taurivon.dev/
 * GitHub: https://github.com/TAURIVON
 * YouTube: https://www.youtube.com/@TAURIVON
 * Core Repository: https://github.com/TAURIVON/TAURIVON-CORE
