@@ -1,5 +1,4 @@
-
 User-agent: *
 Allow: /
 
-Sitemap: https://taurivon.cloud-ip.cc/sitemap.xml
+Sitemap: https://taurivon.dev/sitemap.xml
