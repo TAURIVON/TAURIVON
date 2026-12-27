@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TAURIVON — Технологічна компанія майбутнього</title>
+<title>TAURIVON — Безкоштовні програми від Дерія Єгора</title>
 <meta name="description" content="TAURIVON — екосистема інноваційних проєктів Дерія Єгора: локальний ШІ ChatEPT, захисна утиліта TAURIVON Security Hub та власне програмне забезпечення.">
 <meta name="keywords" content="TAURIVON, Таурівон, ChatEPT, TAURIVON Security Hub, TAURIVON Coder, Дерій Єгор">
 <meta name="author" content="Дерій Єгор">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:site_name" content="TAURIVON">
-<meta property="og:title" content="TAURIVON — Технологічна компанія майбутнього">
+<meta property="og:title" content="TAURIVON — Безкоштовні програми від Дерія Єгора">
 <meta property="og:description" content="Екосистема проєктів TAURIVON (Дерій Єгор): асистент ChatEPT, браузер Taurivon Browser, Security Hub та власне програмне забезпечення.">
 <meta property="og:url" content="https://taurivon.dev/">
 <meta name="twitter:card" content="summary">
@@ -67,7 +67,6 @@ body{background:radial-gradient(900px 600px at 85% 0,#25205c66,transparent),radi
 header{backdrop-filter:blur(12px);background:#070b1acc}
 section{padding-block:5.5rem}
 .hero{min-height:calc(100vh - 70px);min-height:calc(100svh - 70px)}
-h1{background:linear-gradient(100deg,#fff 35%,#6ee7b7 70%,#fde68a);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{font-size:1.1rem;max-width:34rem}
 .hero svg{max-width:520px;overflow:visible}
 .hero svg path{stroke:#6d7fd1;stroke-dasharray:1100;animation:draw 2.5s ease-out}
@@ -109,51 +108,51 @@ details[open] p{animation:up .4s}
 .light header{background:#f4f6ffee}
 .light .card{background:#fff}
 .light #term{background:#03060f;--green:#34d399;--text:#e8ecf8;--line:#232e56}
-.light h1{background-image:linear-gradient(100deg,#111936,#047857,#b45309)}
 .light #stars,.light body::after{display:none}
 .light .btn:not(.ghost){color:#fff}
 #theme{margin-left:auto;padding:.4rem .8rem}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;z-index:10;background:var(--card);padding:.5rem 1rem;border-radius:.6rem}
+.how{color:var(--green);font-size:.9rem;padding:.4rem 0;text-align:center}
+#admin[hidden]{display:none}
+.hero{position:relative}
+#reel{position:absolute;top:0;left:50%;transform:translateX(-50%);width:100vw;height:100%;object-fit:cover;z-index:-2;opacity:.22;pointer-events:none}
+.light #reel{opacity:.08}
+.slide{position:absolute;top:0;left:50%;transform:translateX(-50%);width:100vw;height:100%;object-fit:contain;z-index:-2;opacity:0;transition:opacity .4s;pointer-events:none}
+.slide.show{opacity:.3}
+.light .slide.show{opacity:.12}
 </style>
 </head>
 <body>
 <div id="progress" aria-hidden="true"></div>
 <button id="top" class="btn" aria-label="Нагору" hidden onclick="scrollTo({top:0})">↑</button>
 <canvas id="stars" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Перейти до вмісту</a>
 <header><div class="bar">
 <a class="logo" href="#">♉ TAURIVON</a>
 <button id="theme" class="btn ghost" aria-label="Змінити тему">◐</button>
 <button id="menu" class="btn ghost" aria-label="Меню" aria-expanded="false">☰</button>
-<nav><a href="#about">Про нас</a><a href="#projects">Проєкти</a><a href="#software">Софт</a><a href="#games">Ігри</a><a href="#posts">Блог</a><a href="#roadmap">Дорожня карта</a><a href="#faq">FAQ</a><a href="https://taurivon.dev/docs.html">Документація</a><a href="#contact">Контакти</a></nav>
+<nav><a href="#software">Софт</a><a href="#games">Ігри</a><a href="#posts">Блог</a><a href="#about">Про нас</a><a href="#roadmap">Дорожня карта</a><a href="#faq">FAQ</a><a href="https://taurivon.dev/docs.html">Документація</a><a href="#contact">Контакти</a></nav>
 </div></header>
-<main>
+<main id="main">
 <section class="hero">
+<video id="reel" autoplay muted playsinline preload="auto" aria-hidden="true" src="all.mp4"></video>
 <div>
-<h1>Створюємо інновації разом із TAURIVON</h1>
-<p>Від ідеї до повноцінної технологічної компанії. Штучний інтелект, програмне забезпечення, системи захисту та власні цифрові екосистеми.</p>
-<div class="row"><a class="btn" href="#software">Наш софт</a><a class="btn ghost" href="#roadmap">План розвитку</a></div>
+<h1>Безкоштовні програми від TAURIVON</h1>
+<p>Браузер, редактор коду, калькулятор, локальний чат-бот і лаунчер Minecraft. Проєкт Дерія Єгора.</p>
+<div class="row"><a class="btn" href="#software">Завантажити програми</a><a class="btn ghost" href="#roadmap">План розвитку</a></div>
 </div>
 <svg viewBox="0 0 420 340" aria-label="Сузір’я продуктів TAURIVON">
 <path d="M45 55L150 160 215 215 320 285M80 190L195 270 215 215M80 190L45 120" fill="none" stroke="#46579a"/>
 <a href="#software"><circle cx="45" cy="55" r="7"/><text x="58" y="48">Browser</text></a>
 <a href="#software"><circle cx="150" cy="160" r="7"/><text x="163" y="153">Coder</text></a>
-<a href="#projects"><circle cx="215" cy="215" r="9"/><text x="230" y="210">ChatEPT</text></a>
-<a href="#projects"><circle cx="195" cy="270" r="7"/><text x="180" y="298">Security Hub</text></a>
+<a href="#software"><circle cx="215" cy="215" r="9"/><text x="230" y="210">ChatEPT</text></a>
+<a href="#software"><circle cx="195" cy="270" r="7"/><text x="180" y="298">Security Hub</text></a>
 <a href="#software"><circle cx="80" cy="190" r="7"/><text x="30" y="217">Calc</text></a>
 <a href="#games"><circle cx="320" cy="285" r="7"/><text x="332" y="278">Launcher</text></a>
 <circle cx="45" cy="120" r="3"/>
 </svg>
 </section>
-
-<section id="about" class="two">
-<div><h2>Будуємо якісно, крок за кроком</h2>
-<p>TAURIVON — це не просто назва, а екосистема інноваційних проєктів. Ми створюємо продукти, які розв’язують реальні завдання та забезпечують безпеку.</p></div>
-<div class="card"><h3>Дерій Єгор</h3><small>Засновник та розробник</small><p>Головні напрямки: AI & Security. Шлях до компанії складається з 6 етапів.</p></div>
-</section>
-
-<section id="projects"><h2>Проєкти TAURIVON</h2><div class="grid">
-<div class="card"><h3>🧠 ChatEPT AI</h3><p>Експериментальний локальний чат-бот на правилах з підтримкою української мови.</p></div>
-<div class="card"><h3>🛡️ Security Hub v4.0</h3><p>Навчальна утиліта для базового огляду процесів і мережевих з’єднань. Не замінює антивірус.</p></div>
-</div></section>
 
 <section id="software"><h2>Завантаження софту</h2><div class="card" id="phone" hidden style="margin-bottom:1.25rem;border-color:var(--gold)"><h3>Ви з телефона</h3><p>Ці програми краще запускати на комп’ютері. Надішліть собі посилання, щоб завантажити їх там.</p><button type="button" class="btn" onclick="share(this)">Надіслати посилання</button></div><input id="find" type="search" aria-label="Пошук програм" placeholder="Пошук: калькулятор, браузер, код…" style="max-width:420px"><div class="grid" id="apps"></div><p id="none" role="status"></p></section>
 
@@ -167,16 +166,21 @@ details[open] p{animation:up .4s}
 <h3>🎮 TAURIVON Launcher 3.0.0</h3>
 <p>Лаунчер Minecraft для Windows 11: версії Alpha, Beta, Release та Snapshot, акаунти Microsoft, Ely.by, офлайн і власні, швидке налаштування та мережева гра.</p>
 <p><small>Розпакуйте ZIP і запустіть програму. Це неофіційний продукт, не пов’язаний із Mojang чи Microsoft.</small></p>
+<p style="font-size:.85rem">Створено на основі Freesm Launcher, Prism Launcher, PolyMC та MultiMC. Ліцензія <a href="https://github.com/TAURIVON/TAURIVON-Launcher/blob/HEAD/LICENSE"><small>GPL-3.0</small></a>, <a href="https://github.com/TAURIVON/TAURIVON-Launcher"><small>вихідний код</small></a>.</p>
+<a class="how" href="docs.html#launcher">Інструкція →</a>
 <a class="btn" href="https://github.com/TAURIVON/TAURIVON-Launcher/releases/download/3.0.0/TAURIVON-Launcher-Windows11.zip">Завантажити ZIP</a>
 </div></section>
 
 <section id="posts"><h2>Оновлення TAURIVON</h2>
+<input id="pfind" type="search" aria-label="Пошук постів" placeholder="Пошук у новинах…" style="max-width:420px">
 <div class="grid" id="list" aria-live="polite"><p>Завантаження новин…</p></div>
-<div class="row"><button class="btn ghost" onclick="dlg.showModal()">Написати пост (Адмін)</button></div>
+<button class="btn ghost" id="more" hidden>Показати всі новини</button>
+<div class="row" id="admin" hidden><button class="btn ghost" onclick="dlg.showModal()">Написати пост (Адмін)</button></div>
 <dialog id="dlg"><form id="form">
-<input name="password" type="password" required placeholder="Пароль">
-<input name="heading" required placeholder="Заголовок">
-<textarea name="content" rows="5" required placeholder="Текст посту"></textarea>
+<input name="password" aria-label="Пароль" type="password" autocomplete="current-password" required placeholder="Пароль">
+<input name="heading" aria-label="Заголовок" required placeholder="Заголовок">
+<textarea name="content" aria-label="Текст посту" rows="5" required placeholder="Текст посту"></textarea>
+<p id="count"></p>
 <p id="status" role="status"></p>
 <button class="btn">Опублікувати</button> <button type="button" class="btn ghost" onclick="dlg.close()">Скасувати</button>
 </form></dialog>
@@ -185,6 +189,12 @@ details[open] p{animation:up .4s}
 <section id="console"><h2>Термінал TAURIVON</h2><div class="card" id="term">
 <div id="out" role="log">Напишіть «help» і натисніть Enter.
 </div><form id="cmd"><input aria-label="Команда" placeholder="help" autocomplete="off" autocapitalize="off"></form></div></section>
+
+<section id="about" class="two">
+<div><h2>Будуємо якісно, крок за кроком</h2>
+<p>TAURIVON — це не просто назва, а екосистема інноваційних проєктів. Ми створюємо продукти, які розв’язують реальні завдання та забезпечують безпеку.</p></div>
+<div class="card"><h3>Дерій Єгор</h3><small>Засновник та розробник</small><p>Головні напрямки: AI & Security. Шлях до компанії складається з 6 етапів.</p></div>
+</section>
 
 <section id="roadmap"><h2>Дорожня карта розвитку TAURIVON</h2><div class="grid" id="steps"></div></section>
 
@@ -211,6 +221,7 @@ details[open] p{animation:up .4s}
 </section>
 </main>
 <footer><p>TAURIVON ♉ © 2026. Створив Дерій Єгор. Хостинг: dynadot.com</p>
+<a href="docs.html">Документація</a><a href="security.html">Безпека та конфіденційність</a><br>
 <a href="https://x.com/taurivon">X</a><a href="https://discord.gg/3KABNNrrnb">Discord</a><a href="https://www.youtube.com/@TAURIVON">YouTube</a><a href="https://github.com/TAURIVON">GitHub</a></footer>
 <script>
 const $=s=>document.querySelector(s);
@@ -221,7 +232,7 @@ const apps=[
 ['🧮 TAURIVON Calc v0.1','Python 3.14.5, десктоп','Універсальний калькулятор для звичайних, десяткових і мішаних дробів, степенів та відсотків із вбудованою історією.',raw+'taurivon_calc_v0.1.py'],
 ['💻 TAURIVON Coder v1.3','Python 3.14.5, десктоп','Редактор коду для Python, HTML, CSS, JavaScript та інших мов. Відкриває файли проєкту у вкладках і не підставляє код автоматично.',raw+'taurivon_coder_v1.3.py'],
 ['🌐 TAURIVON Browser v0.14.2','Програма для Windows','Браузер на Chromium із власним пошуком. Вкладки, закладки, плагіни та ваша локальна база сторінок в одній програмі.','https://github.com/TAURIVON/TAURIVON-CORE/releases/download/1.4.2/TAURIVON_Setup_0.14.2.exe']];
-$('#apps').innerHTML=apps.map(([n,t,d,u])=>`<div class="card"><h3>${n}</h3><small>${t}</small><p>${d}</p><a class="btn" href="${u}" target="_blank" rel="noopener">Завантажити</a></div>`).join('');
+$('#apps').innerHTML=apps.map(([n,t,d,u],i)=>`<div class="card"><h3>${n}</h3><small>${t}</small><p>${d}</p><a class="btn" href="${u}" target="_blank" rel="noopener">Завантажити</a><a class="how" href="docs.html#${['chatept','hub','calc','coder','browser'][i]}">Інструкція →</a></div>`).join('');
 $('#steps').innerHTML=[
 ['Фундамент бренду','Створення назви, логотипу, фірмового стилю, GitHub-організації, офіційного сайту та базової структури портфоліо.'],
 ['Перші продукти','Запуск серій TAURIVON Software, розвиток ChatEPT, створення власних ігор та хмарних сервісів.'],
@@ -241,8 +252,49 @@ const esc=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 function render(posts){
 $('#list').innerHTML=Array.isArray(posts)&&posts.length?posts.map(p=>`<article class="card post"><small>${esc(p.badge||'Новина')}, ${esc(p.date)}</small><h3>${esc(p.title)}</h3><p>${esc(p.content)}</p><small>Автор: Дерій Єгор</small></article>`).join(''):'<p>Поки що немає жодного посту.</p>';
 }
-fetch(API,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(render)
-.catch(()=>$('#list').innerHTML='<p>Не вдалося завантажити пости. Перевірте підключення й оновіть сторінку.</p>');
+async function load(){
+$('#list').innerHTML='<p>Завантаження новин…</p>';
+const stop=new AbortController(),timer=setTimeout(()=>stop.abort(),10000);
+let why='';
+try{
+const r=await fetch(API,{cache:'no-cache',signal:stop.signal});
+if(!r.ok){why='Сервер новин відповів помилкою '+r.status+'.';throw 0}
+const data=await r.json();
+render(data);
+try{localStorage.posts=JSON.stringify(data)}catch{}
+}catch(e){
+if(location.protocol==='file:')why='Сторінку відкрито як файл. Перевірте новини на taurivon.dev.';
+else if(!why)why=e.name==='AbortError'?'Сервер новин не відповів за 10 секунд.':'Не вдалося прочитати відповідь сервера новин (мережа, блокувальник або CORS).';
+let old;try{old=JSON.parse(localStorage.posts)}catch{}
+if(Array.isArray(old)&&old.length)render(old);else $('#list').innerHTML='';
+const box=document.createElement('div');box.className='card';
+box.innerHTML='<p></p><button type="button" class="btn ghost">Спробувати ще раз</button>';
+box.querySelector('p').textContent=why+(old?.length?' Показано збережені новини.':'');
+box.querySelector('button').onclick=load;
+$('#list').prepend(box);
+}finally{clearTimeout(timer)}
+}
+load();
+function admin(){
+const h=location.hash,iphone=/iPhone/.test(navigator.userAgent);
+let on=false;
+try{
+if(h==='#admin'&&iphone)localStorage.admin='1';
+if(h==='#admin-off')localStorage.removeItem('admin');
+on=localStorage.admin==='1';
+}catch{on=h==='#admin'}
+$('#admin').hidden=!(on&&iphone);
+if(h==='#admin'&&iphone)$('#posts').scrollIntoView();
+}
+admin();
+addEventListener('hashchange',admin);
+const post=$('#form'),count=()=>$('#count').textContent='Символів: '+post.content.value.length+'. Чернетка зберігається на цьому пристрої.';
+try{const d=JSON.parse(localStorage.draft||'{}');post.heading.value=d.h||'';post.content.value=d.c||''}catch{}
+count();
+post.oninput=()=>{
+count();
+try{localStorage.draft=JSON.stringify({h:post.heading.value,c:post.content.value})}catch{}
+};
 $('#form').onsubmit=async e=>{
 e.preventDefault();
 const f=e.target,b=f.querySelector('.btn'),st=$('#status');
@@ -251,7 +303,7 @@ try{
 const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+f.password.value},body:JSON.stringify({title:f.heading.value.trim(),content:f.content.value.trim()})});
 if(r.status===401){st.textContent='Неправильний пароль';return}
 if(!r.ok)throw 0;
-render(await r.json());f.reset();dlg.close();
+render(await r.json());f.reset();try{localStorage.removeItem('draft')}catch{}count();dlg.close();
 }catch{st.textContent='Не вдалося опублікувати пост'}
 finally{b.disabled=false}
 };
@@ -305,7 +357,8 @@ c.style.display=ok?'':'none';if(ok){n++;c.style.opacity=''}
 $('#none').textContent=n?'':'Нічого не знайдено. Спробуйте інше слово.';
 };
 const root=document.documentElement;
-try{root.classList.toggle('light',localStorage.theme==='light')}catch{}
+let t;try{t=localStorage.theme}catch{}
+root.classList.toggle('light',t?t==='light':matchMedia('(prefers-color-scheme: light)').matches);
 $('#theme').onclick=()=>{
 const l=root.classList.toggle('light');
 try{localStorage.theme=l?'light':'dark'}catch{}
@@ -337,6 +390,69 @@ location.href=a.href;
 delete a.dataset.busy;
 });
 if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent)))$('#phone').hidden=false;
+let all=false;
+function posts(){
+const q=$('#pfind').value.trim().toLowerCase(),items=[...document.querySelectorAll('#list .post')];
+items.forEach((c,i)=>{
+if(!c.querySelector('.send')){
+const b=document.createElement('button');b.type='button';b.className='btn ghost send';b.textContent='Поділитися постом';
+const text=c.querySelector('h3').textContent+'\n'+c.querySelector('p').textContent;
+b.onclick=async()=>{if(navigator.share){try{await navigator.share({text,url:'https://taurivon.dev/#posts'});return}catch(e){if(e.name==='AbortError')return}}copy(b,text)};
+c.append(b);
+}
+const hide=q?!c.textContent.toLowerCase().includes(q):!all&&i>2;
+c.style.display=hide?'none':'';
+});
+$('#more').hidden=all||!!q||items.length<4;
+}
+new MutationObserver(posts).observe($('#list'),{childList:true});
+$('#pfind').oninput=posts;
+$('#more').onclick=()=>{all=true;posts()};
+[['#apps .card:nth-child(5) p','83f212ff-b476-4bb5-9e9a-c1ab19fc4299','TAURIVON Browser'],
+['#apps .card:nth-child(5) p','2769c92b-eebb-4981-a8bd-065000f3635a','TAURIVON Browser'],
+['#games .card p','5b615c5a-b563-4be0-b05b-a4f86416015c','TAURIVON Launcher']].reverse().forEach(([where,id,name])=>{
+const img=new Image();
+img.alt='Скриншот '+name;img.loading='lazy';img.style.cssText='display:block;width:100%;height:auto;border-radius:.6rem;border:1px solid var(--line)';
+img.onerror=()=>img.remove();
+img.src='https://github.com/user-attachments/assets/'+id;
+$(where).after(img);
+});
+document.querySelectorAll('#apps a.btn[href$=".py"]').forEach(a=>{
+const b=document.createElement('button');b.type='button';b.className='btn ghost';b.textContent='Копіювати команду запуску';
+b.onclick=()=>copy(b,'python '+a.href.split('/').pop());
+a.after(b);
+});
+const now=$('#steps').children[2];
+now.style.borderColor='var(--gold)';now.querySelector('small').textContent+=' · зараз';
+addEventListener('keydown',e=>{
+if(e.key==='/'&&!e.target.closest('input,textarea,dialog')){e.preventDefault();$('#find').focus()}
+});
+Object.assign(cmds,{
+help:'Команди: about, soft, games, roadmap, contact, date, docs, security, theme, clear',
+docs:'Інструкції: taurivon.dev/docs.html',
+security:'Безпека: taurivon.dev/security.html'});
+$('#cmd').addEventListener('submit',e=>{
+const v=e.target.querySelector('input').value.trim().toLowerCase();
+if(v==='theme'){$('#theme').click();cmds.theme='Тему змінено.'}
+if(v==='date')cmds.date=new Date().toLocaleString('uk-UA');
+},true);
+const reel=$('#reel');
+const shots=['83f212ff-b476-4bb5-9e9a-c1ab19fc4299','2769c92b-eebb-4981-a8bd-065000f3635a','5b615c5a-b563-4be0-b05b-a4f86416015c'].map(id=>{
+const img=new Image();img.alt='';img.className='slide';img.src='https://github.com/user-attachments/assets/'+id;reel.after(img);return img;
+});
+reel.loop=false;
+reel.onended=async()=>{
+for(const img of shots){
+if(!img.naturalWidth)continue;
+img.classList.add('show');await new Promise(r=>setTimeout(r,2500));img.classList.remove('show');
+}
+reel.currentTime=0;reel.play().catch(()=>{});
+};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){reel.autoplay=false;reel.pause()}
+else{
+const go=()=>reel.play().then(()=>{removeEventListener('touchend',go);removeEventListener('click',go)}).catch(()=>{});
+addEventListener('touchend',go,{passive:true});addEventListener('click',go);go();
+}
 </script>
 </body>
 </html>
